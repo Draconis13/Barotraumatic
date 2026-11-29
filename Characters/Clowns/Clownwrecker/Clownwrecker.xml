@@ -146,6 +146,42 @@
     <Item slot="InnerClothes" Identifier="cultistcostume" />
     <Item Identifier="bikehorn" />
   </inventory>
+        <inventory arrowslot="9" accessiblebyowner="True" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" AccessibleWhenAlive="False" Commonness="4">
+    <Item slot="RightHand,LeftHand" Identifier="clownsawcutter" />
+    <Item Identifier="meth" />
+    <Item Identifier="plasmacutter" />
+    <Item amount="2" Identifier="meth" />
+    <Item amount="2" Identifier="antibleeding1" />
+    <Item slot="Head" Identifier="clownmask" />
+    <Item slot="Card" Identifier="idcard" />
+    <Item slot="Headset" Identifier="headset" />
+    <Item slot="InnerClothes" Identifier="cultistcostume" />
+    <Item Identifier="bikehorn" />
+  </inventory>
+        <inventory arrowslot="9" accessiblebyowner="True" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" AccessibleWhenAlive="False" Commonness="4">
+    <Item slot="RightHand,LeftHand" Identifier="clownsawcutter" />
+    <Item Identifier="meth" />
+    <Item Identifier="plasmacutter" />
+    <Item amount="2" Identifier="meth" />
+    <Item amount="2" Identifier="antibleeding1" />
+    <Item slot="Head" Identifier="pierrotmask" />
+    <Item slot="Card" Identifier="idcard" />
+    <Item slot="Headset" Identifier="headset" />
+    <Item slot="InnerClothes" Identifier="pierrotsuit" />
+    <Item Identifier="bikehorn" />
+  </inventory>
+          <inventory arrowslot="9" accessiblebyowner="True" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" AccessibleWhenAlive="False" Commonness="4">
+    <Item slot="RightHand,LeftHand" Identifier="clownsawcutter" />
+    <Item Identifier="meth" />
+    <Item Identifier="plasmacutter" />
+    <Item amount="2" Identifier="meth" />
+    <Item amount="2" Identifier="antibleeding1" />
+    <Item slot="Head" Identifier="cultistmask" />
+    <Item slot="Card" Identifier="idcard" />
+    <Item slot="Headset" Identifier="headset" />
+    <Item slot="InnerClothes" Identifier="cultistcostume" />
+    <Item Identifier="bikehorn" />
+  </inventory>
   <inventory arrowslot="9" accessiblebyowner="True" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" AccessibleWhenAlive="False" Commonness="2">
     <Item slot="RightHand,LeftHand" Identifier="humandementoniteheavywrench" />
     <Item Identifier="ethanol" />

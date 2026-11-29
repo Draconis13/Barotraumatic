@@ -118,6 +118,17 @@
     <Item Identifier="bikehorn" />
   </inventory>
   <inventory arrowslot="9" accessiblebyowner="True" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" AccessibleWhenAlive="False" Commonness="2">
+    <Item slot="RightHand,LeftHand" Identifier="clownsawcutter" />
+    <Item Identifier="ethanol" />
+    <Item amount="2" Identifier="meth" />
+    <Item amount="2" Identifier="antibleeding1" />
+    <Item slot="Head" Identifier="cultistmask" />
+    <Item slot="Card" Identifier="idcard" />
+    <Item slot="Headset" Identifier="headset" />
+    <Item slot="InnerClothes" Identifier="cultistcostume" />
+    <Item Identifier="bikehorn" />
+  </inventory>
+  <inventory arrowslot="9" accessiblebyowner="True" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" AccessibleWhenAlive="False" Commonness="2">
     <Item slot="LeftHand" Identifier="bikehorn" />
     <Item Identifier="ethanol" />
     <Item amount="2" Identifier="meth" />
