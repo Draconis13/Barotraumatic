@@ -24,7 +24,7 @@
   </inventory>
   <StatusEffect type="OnDeath" delay="0.3" target="This" targetlimb="Head">
     <SpawnItem identifier="urchinflakshrapnel" spawnposition="This" count="11" aimspread="360" rotationtype="Collider" rotation="0" />
-    <Explosion range="500.0" structuredamage="45" playtinnitus="false" smoke="false" applyFireEffects="false" sparks="false" shockwave="false" underwaterbubble="false" force="10.0" itemdamage="0" severlimbsprobability="0.1">
+    <Explosion range="500.0" structuredamage="45" playtinnitus="false" smoke="false" flames="false" applyFireEffects="false" sparks="false" shockwave="false" underwaterbubble="false" force="10.0" itemdamage="0" severlimbsprobability="0.1">
       <Affliction identifier="bleeding" strength="33" dividebylimbcount="true" />
     </Explosion>
     <ParticleEmitter particle="shrapnel" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="1" scalemax="2" />
