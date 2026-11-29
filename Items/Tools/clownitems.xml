@@ -161,9 +161,8 @@
     <Body width="150" height="77" density="40" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="78,-57" aimpos="74,-30" handle1="-121,2" handle2="-20,52" holdangle="0" swingamount="15,20" swingspeed="9" swingwhenusing="true" />
     <RepairTool firedamage="8.0" structurefixamount="-0.125" range="48" barrelpos="20,10" combatpriority="45" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.5" repairthroughholes="true" levelwallfixamount="-5.0" targetforce="10">
-      <RequiredItems identifier="batterycell,fulguriumbatterycell" type="Contained" msg="ItemMsgBatteryCellRequired"></RequiredItems>
+      <RequiredItems items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired"></RequiredItems>
       <StatusEffect type="OnUse" target="Contained" targetidentifiers="batterycell" Condition="-2.0" />
-      <StatusEffect type="OnUse" target="Contained" targetidentifiers="fulguriumbatterycell" Condition="-1.0" />
       <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="-13.0" />
       <StatusEffect type="OnSuccess" targettype="UseTarget" Condition="-10.0" />
       <StatusEffect type="OnPicked" target="Contained" targetidentifiers="batterycell,fulguriumbatterycell">
@@ -212,13 +211,13 @@
     <Sprite texture="%ModDir:2518816103%/Items/Tools/tools.png" sourcerect="0,402,268,172" depth="0.55" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir:2518816103%/Items/Tools/tools.png" sourcerect="0,575,268,172" depth="0.55" maxcondition="40" fadein="true" />
     <Body width="224" radius="45" density="40" />
-    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-60" aimpos="61,-22" handle1="-111,8" handle2="-17,52" holdangle="0" msg="ItemMsgPickUpSelect" swingamount="10,15" swingspeed="7" swingwhenusing="true"/>
-
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-60" aimpos="61,-22" handle1="-111,8" handle2="-17,52" holdangle="0" msg="ItemMsgPickUpSelect" swingamount="10,15" swingspeed="7" swingwhenusing="true">
       <StatusEffect type="OnNotContained" target="This" delay="0.1">
+	  <SpawnItem identifiers="sawcutter" spawnposition="This" />
         <Remove />
       </StatusEffect>
     </Holdable>
-    <RepairTool structurefixamount="-0.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10">
+    <RepairTool structurefixamount="-0.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10" >
       <StatusEffect type="OnUse" targettype="Contained" Condition="-5.2" />
       <StatusEffect type="OnUse" targettype="UseTarget" targets="door,ductblock,aliendoor" Stuck="-20" >
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
