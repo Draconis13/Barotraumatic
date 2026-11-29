@@ -2,7 +2,7 @@
 <Character SpeciesName="Crawlernaught" SpeciesTranslationOverride="" DisplayName="" Group="crawler" Humanoid="False" HasInfo="False" CanInteract="False" Husk="False" UseHuskAppendage="False" NeedsAir="False" NeedsWater="False" UseHumanAI="False" IsMachine="False" CanSpeak="False" ShowHealthBar="False" UseBossHealthBar="False" Noise="100" Visibility="100" BloodDecal="blood" BleedParticleAir="blooddrop" BleedParticleWater="waterblood" BleedParticleMultiplier="1" CanEat="True" EatingSpeed="10" UsePathFinding="True" PathFinderPriority="1" HideInSonar="False" HideInThermalGoggles="False" SonarDisruption="0" DistantSonarRange="0" DisableDistance="25000" SoundInterval="10" DrawLast="False" AITurretPriority="1" AISlowTurretPriority="1" DespawnContainer="">
   <ragdolls folder="default" />
   <animations folder="default" />
-  <health Vitality="2000" DoesBleed="True" CrushDepth="Infinity" UseHealthWindow="False" BleedingReduction="1.5" BurnReduction="0" ConstantHealthRegeneration="0" HealthRegenerationWhenEating="0" StunImmunity="False" PoisonImmunity="False" PoisonVulnerability="1" EmpVulnerability="0" ApplyAfflictionColors="False" Immunities="" />
+  <health Vitality="325" DoesBleed="True" CrushDepth="Infinity" UseHealthWindow="False" BleedingReduction="0.6" BurnReduction="0" ConstantHealthRegeneration="0" HealthRegenerationWhenEating="0.25" StunImmunity="False" PoisonImmunity="False" PoisonVulnerability="1" EmpVulnerability="0" ApplyAfflictionColors="False" Immunities="" />
   <Inventory Slots="Any, Any, Any, Any, Any" AccessibleWhenAlive="False" Commonness="10">
     <Item Identifier="humanribs" />
     <Item amount="4" Identifier="alienblood" />

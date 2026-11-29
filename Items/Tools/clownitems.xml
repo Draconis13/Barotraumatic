@@ -219,7 +219,7 @@
         <Remove />
       </StatusEffect>
     </Holdable>
-    <RepairTool structurefixamount="-0.3.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10" >
+    <RepairTool structurefixamount="-0.3.5" range="46" barrelpos="30,5" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10" >
 	  <StatusEffect type="OnUse" target="this" >
 	  <sound file="%ModDir:2518816103%/Items/Tools/Sawloop2.ogg" type="OnUse" range="800.0" volume="1.3" loop="true" />
 	  </StatusEffect>

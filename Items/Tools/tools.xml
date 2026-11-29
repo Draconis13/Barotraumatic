@@ -25,7 +25,7 @@
     <BrokenSprite texture="%ModDir:2518816103%/Items/Tools/tools.png" sourcerect="0,575,268,172" depth="0.55" maxcondition="40" fadein="true" />
     <Body width="224" radius="45" density="40" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-60" aimpos="61,-22" handle1="-111,8" handle2="-17,52" holdangle="0" msg="ItemMsgPickUpSelect" swingamount="10,15" swingspeed="7" swingwhenusing="true"/>
-    <RepairTool structurefixamount="-0.3.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10">
+    <RepairTool structurefixamount="-0.3.5" range="46" barrelpos="30,5" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10">
       <RequiredItems items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired" />
 	  <RequiredSkill identifier="mechanical" level="45" />
       <StatusEffect type="OnUse" targettype="Contained" targets="mobilebattery" Condition="-0.4" />
@@ -40,7 +40,7 @@
       <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="structure">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
-      <StatusEffect type="OnSuccess" targettype="Limb" severlimbsprobability="0.012">
+      <StatusEffect type="OnSuccess" targettype="Limb" severlimbsprobability="0.013">
         <Conditional EntityType="eq Limb" />
         <Affliction identifier="bleeding" amount="13" />
         <Affliction identifier="lacerations" amount="16.25" />
