@@ -25,16 +25,22 @@
     <BrokenSprite texture="%ModDir:2518816103%/Items/Tools/tools.png" sourcerect="0,575,268,172" depth="0.55" maxcondition="40" fadein="true" />
     <Body width="224" radius="45" density="40" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-60" aimpos="61,-22" handle1="-111,8" handle2="-17,52" holdangle="0" msg="ItemMsgPickUpSelect" swingamount="10,15" swingspeed="7" swingwhenusing="true"/>
-    <RepairTool structurefixamount="-0.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10">
+    <RepairTool structurefixamount="-0.3.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10">
       <RequiredItems items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired" />
+	  <RequiredSkill identifier="mechanical" level="45" />
       <StatusEffect type="OnUse" targettype="Contained" targets="mobilebattery" Condition="-0.4" />
-      <StatusEffect type="OnUse" targettype="UseTarget" targets="door,ductblock,aliendoor" Stuck="-20" Condition="-2.0">
+	  <StatusEffect type="OnUse" target="this" >
+	  <sound file="%ModDir:2518816103%/Items/Tools/Sawloop2.ogg" type="OnUse" range="800.0" volume="1.3" loop="true" />
+	  </StatusEffect>
+	  <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="-6.5" />
+	  <StatusEffect type="OnSuccess" targettype="UseTarget" Condition="-8.0" />
+	  <StatusEffect type="OnUse" targettype="UseTarget" targets="door,ductblock,aliendoor">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="structure">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
-      <StatusEffect type="OnUse" targettype="Limb" severlimbsprobability="0.012">
+      <StatusEffect type="OnSuccess" targettype="Limb" severlimbsprobability="0.012">
         <Conditional EntityType="eq Limb" />
         <Affliction identifier="bleeding" amount="13" />
         <Affliction identifier="lacerations" amount="16.25" />
@@ -46,9 +52,7 @@
         <Sound file="Content/Sounds/Damage/LimbSlash4.ogg" range="800" />
         <Sound file="Content/Sounds/Damage/LimbSlash5.ogg" range="800" />
         <Sound file="Content/Sounds/Damage/LimbSlash6.ogg" range="800" />
-        <RequiredItems identifier="mobilebattery" type="Contained" />
       </StatusEffect>
-      <StatusEffect type="OnUse" targettype="UseTarget" targettags="damageableitem" Condition="-1.5" />
       <ParticleEmitter particle="bubbles" particlespersecond="50" />
       <ParticleEmitterHitStructure particle="plasmaspark" particlespersecond="100" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="800" />
       <ParticleEmitterHitStructure particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="20" />
@@ -56,7 +60,6 @@
       <ParticleEmitterHitItem identifiers="door,hatch,ductblock" particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
       <ParticleEmitterHitItem identifiers="ore" particle="iceshards" particlespersecond="5" anglemin="-40" anglemax="40" velocitymin="10" velocitymax="300" scalemin="0.5" scalemax="1.0" />
       <ParticleEmitterHitCharacter particle="fleshsmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
-      <sound file="%ModDir:2518816103%/Items/Tools/sawloop2.ogg" type="OnUse" range="950" volume="0.8" loop="true" />
       <Fixable identifier="structure" />
       <RequiredSkill identifier="mechanical" level="40" />
       <LightComponent LightColor="0.8,0.7,1.0,0.5" Flicker="0.5">

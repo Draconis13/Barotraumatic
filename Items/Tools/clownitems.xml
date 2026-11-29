@@ -32,16 +32,19 @@
     <RepairTool firedamage="8.0" structurefixamount="-0.125" range="45" barrelpos="20,10" combatpriority="45" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.5" repairthroughholes="true" levelwallfixamount="-5.0" targetforce="10">
       <StatusEffect type="OnUse" target="Contained" targetidentifiers="batterycell" Condition="-2.0" />
       <StatusEffect type="OnUse" target="Contained" targetidentifiers="fulguriumbatterycell" Condition="-1.0" />
-      <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="-13.0" />
+      <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="-20.0" />
       <StatusEffect type="OnSuccess" targettype="UseTarget" Condition="-10.0" />
-      <StatusEffect type="OnPicked" target="Contained" targetidentifiers="batterycell,fulguriumbatterycell">
+      <StatusEffect type="OnPicked">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsaw.ogg" range="500.0" loop="true" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="door,windoweddoor,hatch,ductblock,aliendoor,alienhatch" Stuck="-20.0" Condition="-8">
+      <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="door,windoweddoor,hatch,ductblock,aliendoor,alienhatch" Condition="-8">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="structure">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
+      </StatusEffect>
+	 <StatusEffect type="OnPicked" >
+        <sound file="%ModDir:2518816103%/Items/Tools/sawloop2.ogg" range="500.0" loop="true" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="Limb" severlimbsprobability="0.05">
         <Conditional EntityType="eq Limb" />
@@ -162,19 +165,19 @@
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="78,-57" aimpos="74,-30" handle1="-121,2" handle2="-20,52" holdangle="0" swingamount="15,20" swingspeed="9" swingwhenusing="true" />
     <RepairTool firedamage="8.0" structurefixamount="-0.125" range="48" barrelpos="20,10" combatpriority="45" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.5" repairthroughholes="true" levelwallfixamount="-5.0" targetforce="10">
       <RequiredItems items="mobilebattery" type="Contained" msg="ItemMsgBatteryCellRequired"></RequiredItems>
-      <StatusEffect type="OnUse" target="Contained" targetidentifiers="batterycell" Condition="-2.0" />
-      <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="-13.0" />
+      <StatusEffect type="OnUse" target="Contained" targets="mobilebattery" Condition="-1.5" />
+      <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="-20.0" />
       <StatusEffect type="OnSuccess" targettype="UseTarget" Condition="-10.0" />
-      <StatusEffect type="OnPicked" target="Contained" targetidentifiers="batterycell,fulguriumbatterycell">
+      <StatusEffect type="OnPicked" target="Contained" targets="mobilebattery">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsaw.ogg" range="500.0" loop="true" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="door,windoweddoor,hatch,ductblock,aliendoor,alienhatch" Stuck="-20.0" Condition="-8">
+      <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="door,windoweddoor,hatch,ductblock,aliendoor,alienhatch" Condition="-1.5">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
       <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="structure">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="Limb" severlimbsprobability="0.05">
+      <StatusEffect type="OnSuccess" target="Limb" severlimbsprobability="0.05">
         <Conditional EntityType="eq Limb" />
         <Affliction identifier="lacerations" strength="27" />
         <Affliction identifier="lacerations" strength="14" probability="0.35" />
@@ -193,7 +196,6 @@
         <!--  temporary workaround to a bug in v0.9.4.0: due to a bug in the MatchOnEmpty logic, 
                 conditionals would always be considered true if the StatusEffect has not targets or RequiredItems,
                 which in this case causing the sounds to always play when there's no valid Limb to target -->
-        <RequiredItems identifier="mobilebattery" type="Contained" />
       </StatusEffect>
       <ParticleEmitterHitStructure particle="spark" particlespersecond="100" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="800" />
       <ParticleEmitterHitItem identifiers="door,hatch,ductblock" particle="spark" particlespersecond="100" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="800" />
@@ -217,12 +219,15 @@
         <Remove />
       </StatusEffect>
     </Holdable>
-    <RepairTool structurefixamount="-0.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10" >
-      <StatusEffect type="OnUse" targettype="Contained" Condition="-5.2" />
-      <StatusEffect type="OnUse" targettype="UseTarget" targets="door,ductblock,aliendoor" Stuck="-20" >
+    <RepairTool structurefixamount="-0.3.5" range="46" barrelpos="25,10" combatpriority="35" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.75" repairthroughholes="true" levelwallfixamount="-4.0" targetforce="10" >
+	  <StatusEffect type="OnUse" target="this" >
+	  <sound file="%ModDir:2518816103%/Items/Tools/Sawloop2.ogg" type="OnUse" range="800.0" volume="1.3" loop="true" />
+	  </StatusEffect>
+	  <StatusEffect type="OnSuccess" targettype="UseTarget" targets="weldable" Stuck="-7" />
+	  <StatusEffect type="OnUse" targettype="UseTarget" targets="door,ductblock,aliendoor" Condition="-3">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
-      <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="structure">
+      <StatusEffect type="OnUse" target="UseTarget" targetidentifiers="structure" Condition="-3">
         <sound file="%ModDir:2518816103%/Items/Tools/chainsawMetal.ogg" range="500.0" loop="true" />
       </StatusEffect>
       <StatusEffect type="OnUse" targettype="Limb" severlimbsprobability="0.012">
@@ -246,7 +251,6 @@
       <ParticleEmitterHitItem identifiers="door,hatch,ductblock" particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
       <ParticleEmitterHitItem identifiers="ore" particle="iceshards" particlespersecond="5" anglemin="-40" anglemax="40" velocitymin="10" velocitymax="300" scalemin="0.5" scalemax="1.0" />
       <ParticleEmitterHitCharacter particle="fleshsmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
-      <sound file="%ModDir:2518816103%/Items/Tools/sawloop2.ogg" type="OnUse" range="750" loop="true" />
       <Fixable identifier="structure" />
       <RequiredSkill identifier="mechanical" level="40" />
       <LightComponent LightColor="0.8,0.7,1.0,0.5" Flicker="0.5">
