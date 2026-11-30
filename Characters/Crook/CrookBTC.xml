@@ -7,10 +7,10 @@
   <gibemitter particle="blackgib" particleamount="30" velocitymin="200" velocitymax="500" anglemin="0" anglemax="360" scalemin="0.7" scalemax="1.3" emitinterval="0" particlespersecond="0" highqualitycollisiondetection="False" copyentityangle="False" />
   <health vitality="300" doesbleed="True" crushdepth="Infinity" usehealthwindow="False" bleedingreduction="0.8" burnreduction="0" constanthealthregeneration="0.1" healthregenerationwheneating="1" poisonvulnerability="2">
     <Limb Name="Other">
-      <VitalityMultiplier type="damage,burn" multiplier="1.0" />
+      <VitalityMultiplier type="damage,burn" multiplier="0.8" />
     </Limb>
     <Limb Name="Head">
-      <VitalityMultiplier type="damage,burn" multiplier="1.5" />
+      <VitalityMultiplier type="damage,burn" multiplier="1.2" />
     </Limb>
   </health>
   <sound file="%ModDir%/Characters/Crook/idle1.ogg" state="Idle" range="500" volume="1" />
