@@ -7,12 +7,16 @@
       
       <!-- TODO: use custom generic text for all monster missions -->
       <!-- <missionname.outpostdefensegeneric>Creature outpost attack</missionname.outpostdefensegeneric>
-      <missiondescription.outpostdefensegeneric>A swarm of creatures has ventured near [location1], and must've noticed there's something tasty inside the outpost. Take them down to save the outpost dwellers from becoming their meal!</missiondescription.outpostdefensegeneric> -->
-  
+      <missiondescription.outpostdefensegeneric>A swarm of creatures has ventured near [location1], and must've noticed there's something tasty inside the outpost. Take them down to save the outpost dwellers from becoming their meal!</missiondescription.outpostdefensegeneric>   
+      <missionsuccess.outpostdefensegeneric>The creatures have been killed, and [location1] is safe again.</missionsuccess.outpostdefensegeneric>
+      <missionfailure.outpostdefensegeneric>Fending off the creature swarm failed, costing a couple of lives.</missionfailure.outpostdefensegeneric>
+      <missionheader0.outpostdefensegeneric>Creatures terminated</missionheader0.outpostdefensegeneric>
+      
+      -->
   <MonsterMission
     Type="OutpostDefenseMonsters"
-    identifier="outpostdefensecustom"
-    textidentifier="outpostdefensecustom"
+    identifier="outpostdefensecustom1"
+    textidentifier="outpostdefensegeneric"
     tags="outpostdefense,outpostdefensemonsters,defendplayeroutpost_6pop"
     difficulty="1"
     MinLevelDifficulty="0"
@@ -37,7 +41,7 @@
       <monster character="crawler" min="4" max="6"/>
     </MonsterWave>
     <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
-    <message header="missionheader0.killmudraptors1" text="missionsuccess.outpostdefensecrawlers1"/>
+    <message header="missionheader0.outpostdefensegeneric" text="missionsuccess.outpostdefensegeneric"/>
     <ActionsOnSuccess CampaignOnly="true">
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
