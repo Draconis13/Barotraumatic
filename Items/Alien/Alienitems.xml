@@ -326,7 +326,7 @@
     </Projectile>
   </Item>
 
-  <Item name="rain" identifier="raining" category="Alien" maxstacksize="1" Tags="alien,smallitem,smallalienartifact" scale="0.5" impactsoundtag="impact_metal_heavy" hideinmenus="true" >
+  <!-- <Item name="rain" identifier="raining" category="Alien" maxstacksize="1" Tags="alien,smallitem,smallalienartifact" scale="0.5" impactsoundtag="impact_metal_heavy" hideinmenus="true" >
     <Upgrade gameversion="0.9.3.1" scale="0.5" />
     <Sprite texture="content/items/alien/AlienRuins_Items.png" depth="0.7" sourcerect="48,1952,73,76" origin="0.5,0.5" />
     <Body width="30" height="55" density="20" />
@@ -340,9 +340,9 @@
       <!--<StatusEffect type="NotInWater" targettype="This,NearbyCharacters" range="500" setvalue="true" stackable="false" delay="0.5">
         <Affliction identifier="trinkenrain_water" strength="10" />
       </StatusEffect>-->
-    </Holdable>
+  <!--  </Holdable>
     <Pump canbeselected="false" maxflow="100" PowerConsumption="0.0" MinVoltage="0.0" IsOn="true" VulnerableToEMP="false" IsActive="True" />
-  </Item>
+  </Item> -->
 
   <Item name="water elite noodle arm" identifier="watcherelitetentacle" tags="" health="100" hideinmenus="true" category="" sonarsize="0" scale="1" damagedbyexplosions="false" damagedbyprojectiles="false" damagedbyrepairtools="false" damagedbymeleeweapons="false" impactsoundtag="impact_soft">
     <Sprite texture="%ModDir%/Characters/Watcherelite/tentacle.png" sourcerect="0,0,1,1" depth="0.55" origin="0.5,0.5" />
