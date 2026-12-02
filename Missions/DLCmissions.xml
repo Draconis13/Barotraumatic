@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Missions>
+
+  <!-- Example of outpost defense mission -->
+  <!-- The tag defendplayeroutpost_Xpop is picked based on how many X dwellers you have: 6+, 9+, 12+, 15+ 
+       We might want to ignore that entirely and only use Min/MaxLevelDifficulty, so we could just add all the Xpop tags on every mission -->
+      
+      <!-- TODO: use custom generic text for all monster missions -->
+      <!-- <missionname.outpostdefensegeneric>Creature outpost attack</missionname.outpostdefensegeneric>
+      <missiondescription.outpostdefensegeneric>A swarm of creatures has ventured near [location1], and must've noticed there's something tasty inside the outpost. Take them down to save the outpost dwellers from becoming their meal!</missiondescription.outpostdefensegeneric> -->
+  
+  <MonsterMission
+    Type="OutpostDefenseMonsters"
+    identifier="outpostdefensecustom"
+    textidentifier="outpostdefensecustom"
+    tags="outpostdefense,outpostdefensemonsters,defendplayeroutpost_6pop"
+    difficulty="1"
+    MinLevelDifficulty="0"
+    MaxLevelDifficulty="30"
+    commonness="100"
+    reward="0"
+    sideobjective="true"
+    MinDistFromSubs="1000"
+    SeparateSpawnPositionForEachMonster="true"
+    FailureCondition="OutpostDestroyed"
+    FailIfMonstersNotKilled="true"
+    ForceDestructibleOutposts="true"   
+    ForceAllowStealing="true" 
+    ForceRespawnInsideOutpost="true"
+    startdelay="30"
+    sonarlabel="character.crawler"
+    maxsonarmarkerdistance="10000">
+    <MonsterWave>
+      <monster character="crawler" amount="4"/>      
+    </MonsterWave>
+    <MonsterWave ForceSpawnAfter="120" DelayAfterPreviousWave="5">
+      <monster character="crawler" min="4" max="6"/>
+    </MonsterWave>
+    <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
+    <message header="missionheader0.killmudraptors1" text="missionsuccess.outpostdefensecrawlers1"/>
+    <ActionsOnSuccess CampaignOnly="true">
+      <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
+    </ActionsOnSuccess>
+    <ActionsOnFailure CampaignOnly="true">
+      <!-- lose 1 dweller if you don't complete the mission (e.g. leave without killing the monsters) -->
+      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+    </ActionsOnFailure>
+    <OverrideMusic state="0" type="pvp" />
+    <LocationType identifier="PlayerOutpost" />
+    <LocationType identifier="AnyOutpost" />
+  </MonsterMission>
+
+</Missions>
