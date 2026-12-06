@@ -337,10 +337,10 @@
         <sound file="%ModDir:2518816103%/Items/Aliens/trinketrain.ogg" range="800.0" volume="1" loop="true" />
         <ParticleEmitter particle="rainfall" AngleMin="25" AngleMax="170" DistanceMin="100" DistanceMax="600" ScaleMultiplier="1,1" ParticleAmount="10" ParticlesPerSecond="1" ColorMultiplier="255,255,255,255" />
       </StatusEffect>
-      <!--<StatusEffect type="NotInWater" targettype="This,NearbyCharacters" range="500" setvalue="true" stackable="false" delay="0.5">
+     <StatusEffect type="NotInWater" targettype="This,NearbyCharacters" range="500" setvalue="true" stackable="false" delay="0.5">
         <Affliction identifier="trinkenrain_water" strength="10" />
-      </StatusEffect>-->
-  <!--  </Holdable>
+      </StatusEffect>
+ </Holdable>
     <Pump canbeselected="false" maxflow="100" PowerConsumption="0.0" MinVoltage="0.0" IsOn="true" VulnerableToEMP="false" IsActive="True" />
   </Item> -->
 
