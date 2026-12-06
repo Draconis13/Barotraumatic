@@ -563,7 +563,7 @@ MonsterEvent
         <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="1" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
         <MonsterEvent characterfile="Latcher" minamount="1" maxamount="1" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
         <MonsterEvent characterfile="Endwhale" minamount="1" maxamount="1" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="2" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="2" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
         <MonsterEvent characterfile="Hammerheadmauler" minamount="1" maxamount="1" spawntype="abyss" musictype="deep" delaybetweenspawns="15" />
         <MonsterEvent characterfile="Hammerhead_hard" minamount="1" maxamount="2" spawntype="abyss" musictype="deep" />
         <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" spawntype="abyss" musictype="deep" />
@@ -1829,8 +1829,8 @@ MonsterEvent
           <MonsterEvent characterfile="Stonewanderericelarge" minamount="1" maxamount="2" scatter="3000" probability="0.7" spawntype="abyss" delaybetweenspawns="5" />
         </EventSet>
         <EventSet chooserandom="false">
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="2" maxamount="3" scatter="3000" probability="0.7" spawntype="abyss" delaybetweenspawns="5" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="2" maxamount="3" scatter="3000" probability="0.7" spawntype="abyss" delaybetweenspawns="5" />
         </EventSet>
         <EventSet chooserandom="false">
           <MonsterEvent characterfile="Hammerheadmauler" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
@@ -1888,7 +1888,7 @@ MonsterEvent
         <MonsterEvent characterfile="Cnidae" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
 		<MonsterEvent characterfile="Cnidaeprime" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
 		<MonsterEvent characterfile="Giantcrab" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Mudraptor_unarmored" minamount="2" maxamount="3" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
 		<MonsterEvent characterfile="Minesmall" minamount="3" maxamount="4" scatter="4000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
@@ -1981,7 +1981,7 @@ MonsterEvent
 		<MonsterEvent characterfile="Cnidaeprime" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
 		<MonsterEvent characterfile="Psiloturtle" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
 		<MonsterEvent characterfile="Giantcrab" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Mudraptor_unarmored" minamount="2" maxamount="3" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Minesmall" minamount="3" maxamount="4" scatter="4500" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
@@ -2082,7 +2082,7 @@ MonsterEvent
         <MonsterEvent characterfile="Cnidae" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
 		<MonsterEvent characterfile="Cnidaeprime" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
 		<MonsterEvent characterfile="Giantcrab" minamount="1" maxamount="1" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Mudraptor_unarmored" minamount="2" maxamount="3" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
         <MonsterEvent characterfile="Minesmall" minamount="3" maxamount="4" scatter="5000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
@@ -2506,7 +2506,7 @@ MonsterEvent
           <MonsterEvent characterfile="Cnidae" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Giantcrab" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
           <MonsterEvent characterfile="Stonewandererice" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
 	    <EventSet chooserandom="false">
@@ -2671,7 +2671,7 @@ MonsterEvent
           <MonsterEvent characterfile="Cnidae" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Giantcrab" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
           <MonsterEvent characterfile="Stonewandererice" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
 		<EventSet chooserandom="false">
@@ -2836,7 +2836,7 @@ MonsterEvent
           <MonsterEvent characterfile="Cnidae" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Giantcrab" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
           <MonsterEvent characterfile="Stonewandererice" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
 		        <EventSet chooserandom="false">
@@ -3001,7 +3001,7 @@ MonsterEvent
           <MonsterEvent characterfile="Cnidae" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Giantcrab" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" probability="0.5" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" musictype="flooded" />
           <MonsterEvent characterfile="Stonewandererice" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
 		<EventSet chooserandom="false">
@@ -3734,8 +3734,8 @@ MonsterEvent
           <MonsterEvent characterfile="Hammerhead_Abyss" minamount="2" maxamount="3" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
         </EventSet>
         <EventSet chooserandom="false">
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="2" maxamount="2" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="2" maxamount="2" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
           <MonsterEvent characterfile="Charybdis" minamount="0" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
         </EventSet>
         <EventSet chooserandom="false">
@@ -3775,7 +3775,7 @@ MonsterEvent
         <MonsterEvent characterfile="Prawn_Razor" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Prawn_Horned" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Tigerthresher" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Carrier" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Clownhomie" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Psiloturtle" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -3870,7 +3870,7 @@ MonsterEvent
         <MonsterEvent characterfile="Hammerhead_young" minamount="3" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Prawn_Razor" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Prawn_Horned" minamount="3" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Carrier" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Clownhomie" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Psiloturtle" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -3966,7 +3966,7 @@ MonsterEvent
         <MonsterEvent characterfile="Hammerhead_young" minamount="3" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Prawn_Razor" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Prawn_Horned" minamount="3" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Carrier" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Clownhomie" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Psiloturtle" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -4064,7 +4064,7 @@ MonsterEvent
         <MonsterEvent characterfile="Hammerhead_young" minamount="3" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Prawn_Razor" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Prawn_Horned" minamount="3" maxamount="3" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-        <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+        <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         <MonsterEvent characterfile="Clownhomie" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Psiloturtle" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
 		<MonsterEvent characterfile="Psilosaur" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -4736,8 +4736,8 @@ MonsterEvent
           <MonsterEvent characterfile="Molochbaby" minamount="0" maxamount="8" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
           <MonsterEvent characterfile="Stonewandererice" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -5026,8 +5026,8 @@ MonsterEvent
           <MonsterEvent characterfile="Molochbaby" minamount="0" maxamount="8" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
           <MonsterEvent characterfile="Stonewandererice" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -5313,8 +5313,8 @@ MonsterEvent
           <MonsterEvent characterfile="Molochbaby" minamount="0" maxamount="8" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
           <MonsterEvent characterfile="Stonewandererice" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -5621,8 +5621,8 @@ MonsterEvent
           <MonsterEvent characterfile="Molochbaby" minamount="0" maxamount="8" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="0" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="0" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
         </EventSet>
         <EventSet chooserandom="false">
           <MonsterEvent characterfile="Stonewandererice" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -6335,8 +6335,8 @@ MonsterEvent
         </EventSet>
         <EventSet chooserandom="false">
           <MonsterEvent characterfile="Charybdis" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="0" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="2" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="0" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="2" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
         </EventSet>
 		        <EventSet chooserandom="false">
           <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
@@ -7249,7 +7249,7 @@ MonsterEvent
           <MonsterEvent characterfile="Stonewanderercrystal" minamount="3" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Latcher_hatchling" minamount="4" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Coelanth" minamount="4" maxamount="6" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Legacycharybdis" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Prawn_Horned" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
         </EventSet>
@@ -7307,7 +7307,7 @@ MonsterEvent
           <MonsterEvent characterfile="Leatherback_Titan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="CthulhuWild" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Endworm_young" minamount="1" maxamount="3" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Nuclearmine" minamount="3" maxamount="4" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Muddragon" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
@@ -7513,7 +7513,7 @@ MonsterEvent
           <MonsterEvent characterfile="Stonewanderercrystal" minamount="3" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Latcher_hatchling" minamount="4" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Coelanth" minamount="4" maxamount="6" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Legacycharybdis" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Prawn_Horned" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
         </EventSet>
@@ -7579,7 +7579,7 @@ MonsterEvent
           <MonsterEvent characterfile="Leatherback_Titan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="CthulhuWild" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Endworm_young" minamount="1" maxamount="3" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Nuclearmine" minamount="3" maxamount="4" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Muddragon" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
@@ -7820,7 +7820,7 @@ MonsterEvent
           <MonsterEvent characterfile="Stonewanderercrystal" minamount="3" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Latcher_hatchling" minamount="4" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Coelanth" minamount="4" maxamount="6" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Legacycharybdis" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Prawn_Horned" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
         </EventSet>
@@ -7878,7 +7878,7 @@ MonsterEvent
           <MonsterEvent characterfile="Leatherback_Titan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="CthulhuWild" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Endworm_young" minamount="1" maxamount="3" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Nuclearmine" minamount="3" maxamount="4" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Muddragon" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
@@ -8113,7 +8113,7 @@ MonsterEvent
           <MonsterEvent characterfile="Stonewanderercrystal" minamount="3" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Latcher_hatchling" minamount="4" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Coelanth" minamount="4" maxamount="6" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Legacycharybdis" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Prawn_Horned" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="2" spawntype="mainpath,sidepath" />
         </EventSet>
@@ -8171,7 +8171,7 @@ MonsterEvent
           <MonsterEvent characterfile="Leatherback_Titan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="CthulhuWild" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Endworm_young" minamount="1" maxamount="3" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Nuclearmine" minamount="3" maxamount="4" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="5000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
           <MonsterEvent characterfile="Muddragon" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="3" spawntype="mainpath,sidepath" />
@@ -9030,7 +9030,7 @@ MonsterEvent
         <EventSet chooserandom="false">
           <MonsterEvent characterfile="Charybdis" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="120" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Charybdisdol" minamount="1" maxamount="1" spawntype="abyss" scatter="3000" delaybetweenspawns="60" musictype="deep" />
-          <MonsterEvent characterfile="Charybdisadol" minamount="1" maxamount="1" spawntype="abyss" scatter="3000" delaybetweenspawns="60" musictype="deep" />
+          <MonsterEvent characterfile="Charybdis_young" minamount="1" maxamount="1" spawntype="abyss" scatter="3000" delaybetweenspawns="60" musictype="deep" />
         </EventSet>
         <EventSet identifier="wtfthermalwormal" chooserandom="false">
           <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1200" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
