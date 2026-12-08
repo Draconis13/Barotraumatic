@@ -934,7 +934,7 @@ _____ \_ |__ ___.__. ______ ______
             <MonsterEvent characterfile="Minoga" minamount="0" maxamount="2" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
           </EventSet>
           <EventSet chooserandom="false">
-            <MonsterEvent characterfile="Crawlerold" minamount="" maxamount="2" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="3" />
+            <MonsterEvent characterfile="Crawlerold" minamount="1" maxamount="2" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="3" />
             <MonsterEvent characterfile="Crawler" minamount="2" maxamount="3" scatter="3000" spawntype="mainpath,sidepath" delaybetweenspawns="1" />
           </EventSet>
         </EventSet>
