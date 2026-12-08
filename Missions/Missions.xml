@@ -939,18 +939,19 @@
   </MonsterMission>
 
   <MonsterMission
+  name="Demining Operations"
+  identifier="demining1" 
+  tags="killmonster,killmonster_set1"
+  type="Monster" 
+  SeparateSpawnPositionForEachMonster="true"
   textidentifier=""
   successmessage="The mines have successfully been destroyed." 
   sonarlabel="Mine Signal" 
   reward="1250" maxsonarmarkerdistance="18000" 
   commonness="35" 
   difficulty="1"
-  description="Some naval mines that were placed between the path from [location1] and [location2] have now been thrown off from their position and now dangerously roam the path. The administrators are offering [reward] to anyone who gets rid of these naval mines to allow commercial flights to enter the path safely again."
-  type="Monster" 
-  tags="killmonster,killmonster_set1"
-  identifier="demining1" name="Demining Operations">
-    <monster character="Mine" min="2" max="3" scatter="3000" />
-    <monster character="Minesmall" min="1" max="3" scatter="3000" />
+  description="Some naval mines that were placed between the path from [location1] and [location2] have now been thrown off from their position and now dangerously roam the path. The administrators are offering [reward] to anyone who gets rid of these naval mines to allow commercial flights to enter the path safely again.">
+    <monster character="Mine" min="4" max="5" scatter="3000" />
     <monster character="Minedetached" min="2" max="3" scatter="3000" />
     <Reputation identifier="location" amount="1" />
     <Icon color="105,105,105" sourcerect="4,263,243,244" texture="Content/UI/MissionIcons.png" />
@@ -959,18 +960,19 @@
   </MonsterMission>
 
   <MonsterMission
+  name="Demining Operations"
+  identifier="demining2" 
+  tags="killmonster,killmonster_set2"
+  type="Monster" 
+  SeparateSpawnPositionForEachMonster="true"
   textidentifier=""
   successmessage="The mines have successfully been destroyed." 
   sonarlabel="Mine Signal" 
   reward="1775" maxsonarmarkerdistance="18000" 
   commonness="35" 
   difficulty="1"
-  description="Some naval mines that were placed between the path from [location1] and [location2] have now been thrown off from their position and now dangerously roam the path. The administrators are offering [reward] to anyone who gets rid of these naval mines to allow commercial flights to enter the path safely again."
-  type="Monster" 
-  tags="killmonster,killmonster_set2"
-  identifier="demining2" name="Demining Operations">
-    <monster character="Mine" min="3" max="4" scatter="3000" />
-    <monster character="Minesmall" min="2" max="3" scatter="4000" />
+  description="Some naval mines that were placed between the path from [location1] and [location2] have now been thrown off from their position and now dangerously roam the path. The administrators are offering [reward] to anyone who gets rid of these naval mines to allow commercial flights to enter the path safely again.">
+    <monster character="Mine" min="5" max="7" scatter="3000" />
     <monster character="Minedetached" min="3" max="5" scatter="5000" />
     <Reputation identifier="location" amount="2" />
     <Icon color="105,105,105" sourcerect="4,263,243,244" texture="Content/UI/MissionIcons.png" />
@@ -979,17 +981,20 @@
   </MonsterMission>
 
   <MonsterMission
+  name="Demining Operations"
+  identifier="massdemining"
+  tags="killmonster,killmonster_set3"
+  type="Monster" 
+  SeparateSpawnPositionForEachMonster="true"
   textidentifier=""
   successmessage="The mines have successfully been destroyed." 
   sonarlabel="Mine Signals" 
   reward="2150" maxsonarmarkerdistance="18000" 
   commonness="40" 
   difficulty="3"
-  description="The authorities have detected a large formation of naval mines around [location1] and [location2]. These mines are unhooked and are purpously placed to destroy and disrupt a transportation route. The authorities are offering [reward] to anyone who could disarm or explode the mines in the area to resume commercial flights."
-  type="Monster" 
-  tags="killmonster,killmonster_set3"
-  identifier="massdemining" name="Clearing a Massive Minefield">
-    <monster character="Minedetached" min="10" max="18" scatter="5000" />
+  description="The authorities have detected a large formation of naval mines around [location1] and [location2]. These mines are unhooked and are purpously placed to destroy and disrupt a transportation route. The authorities are offering [reward] to anyone who could disarm or explode the mines in the area to resume commercial flights.">
+    <monster character="Mine" min="4" max="6" scatter="5000" />
+    <monster character="Minedetached" min="6" max="14" scatter="5000" />
     <Reputation identifier="location" amount="3" />
     <Icon color="105,105,105" sourcerect="4,263,243,244" texture="Content/UI/MissionIcons.png" />
     <LocationType from="AnyOutpost" to="Any" />
