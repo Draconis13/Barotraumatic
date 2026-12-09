@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Missions>
 
-  <!-- Example of outpost defense mission -->
   <!-- The tag defendplayeroutpost_Xpop is picked based on how many X dwellers you have: 6+, 9+, 12+, 15+ 
        We might want to ignore that entirely and only use Min/MaxLevelDifficulty, so we could just add all the Xpop tags on every mission -->
       
-      <!-- TODO: use custom generic text for all monster missions -->
-      <!-- <missionname.outpostdefensegeneric>Creature outpost attack</missionname.outpostdefensegeneric>
-      <missiondescription.outpostdefensegeneric>A swarm of creatures has ventured near [location1], and must've noticed there's something tasty inside the outpost. Take them down to save the outpost dwellers from becoming their meal!</missiondescription.outpostdefensegeneric>   
-      <missionsuccess.outpostdefensegeneric>The creatures have been killed, and [location1] is safe again.</missionsuccess.outpostdefensegeneric>
-      <missionfailure.outpostdefensegeneric>Fending off the creature swarm failed, costing a couple of lives.</missionfailure.outpostdefensegeneric>
-      <missionheader0.outpostdefensegeneric>Creatures terminated</missionheader0.outpostdefensegeneric>
+  <!--
+  Monsters can be set to spawn in waves
+  startdelay="60" to set when the first wave spawns (should we just use forcespawnafter instead?)
+  DelayAfterPreviousWave="" is a timer for spawning the wave after the previous wave gets wiped out
+  ForceSpawnAfter="" is an absolute timer that spawns even if previous wave is still alive
+  -->
       
-      -->
+      
+  <!-- example mission template, DO NO TOUCH, 0 commonness so it doesnt spawn -->
   <MonsterMission
     Type="OutpostDefenseMonsters"
     identifier="outpostdefensecustom1"
     textidentifier="outpostdefensegeneric"
-    tags="outpostdefense,outpostdefensemonsters,defendplayeroutpost_6pop"
+    tags="outpostdefense,outpostdefensemonsters,defendplayeroutpost_6pop,defendplayeroutpost_9pop,defendplayeroutpost_12pop,defendplayeroutpost_15pop"
     difficulty="1"
     MinLevelDifficulty="0"
     MaxLevelDifficulty="30"
-    commonness="100"
+    commonness="0"
     reward="0"
     sideobjective="true"
     MinDistFromSubs="1000"
@@ -31,8 +31,8 @@
     ForceDestructibleOutposts="true"   
     ForceAllowStealing="true" 
     ForceRespawnInsideOutpost="true"
-    startdelay="30"
-    sonarlabel="character.crawler"
+    startdelay="60"
+    sonarlabel="missionsonarlabel.target"
     maxsonarmarkerdistance="10000">
     <MonsterWave>
       <monster character="crawler" amount="4"/>      
@@ -48,6 +48,103 @@
     <ActionsOnFailure CampaignOnly="true">
       <!-- lose 1 dweller if you don't complete the mission (e.g. leave without killing the monsters) -->
       <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+    </ActionsOnFailure>
+    <OverrideMusic state="0" type="pvp" />
+    <LocationType identifier="PlayerOutpost" />
+    <LocationType identifier="AnyOutpost" />
+  </MonsterMission>
+
+<!-- 
+  ////////////////
+  ////////////////
+  ////////////////
+ -->
+
+  <MonsterMission
+    Type="OutpostDefenseMonsters"
+    identifier="outpostdefenseleatherbacks"
+    textidentifier="outpostdefensegeneric"
+    tags="outpostdefense,outpostdefensemonsters,defendplayeroutpost_6pop,defendplayeroutpost_9pop,defendplayeroutpost_12pop,defendplayeroutpost_15pop"
+    difficulty="3"
+    MinLevelDifficulty="35"
+    MaxLevelDifficulty="80"
+    commonness="30"
+    reward="0"
+    sideobjective="true"
+    MinDistFromSubs="1500"
+    SeparateSpawnPositionForEachMonster="true"
+    FailureCondition="OutpostDestroyed"
+    FailIfMonstersNotKilled="true"
+    ForceDestructibleOutposts="true"   
+    ForceAllowStealing="true" 
+    ForceRespawnInsideOutpost="true"
+    startdelay="60"
+    sonarlabel="missionsonarlabel.target"
+    maxsonarmarkerdistance="10000">
+    <MonsterWave>
+      <monster character="Leatherback" amount="1"/>
+    </MonsterWave>
+    <MonsterWave ForceSpawnAfter="120" DelayAfterPreviousWave="10">
+      <monster character="Leatherback" amount="1"/>
+    </MonsterWave>
+    <MonsterWave ForceSpawnAfter="240" DelayAfterPreviousWave="10">
+      <monster character="Leatherback_Porphyrios" min="1" max="1"/>
+    </MonsterWave>
+    <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
+    <message header="missionheader0.outpostdefensegeneric" text="missionsuccess.outpostdefensegeneric"/>
+    <ActionsOnSuccess CampaignOnly="true">
+      <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
+    </ActionsOnSuccess>
+    <ActionsOnFailure CampaignOnly="true">
+      <!-- lose 1 dweller if you don't complete the mission (e.g. leave without killing the monsters) -->
+      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+    </ActionsOnFailure>
+    <OverrideMusic state="0" type="pvp" />
+    <LocationType identifier="PlayerOutpost" />
+    <LocationType identifier="AnyOutpost" />
+  </MonsterMission>
+
+  <MonsterMission
+    Type="OutpostDefenseMonsters"
+    identifier="outpostdefensebarracudas"
+    textidentifier="outpostdefensegeneric"
+    tags="outpostdefense,outpostdefensemonsters,defendplayeroutpost_6pop,defendplayeroutpost_9pop,defendplayeroutpost_12pop,defendplayeroutpost_15pop"
+    difficulty="3"
+    MinLevelDifficulty="0"
+    MaxLevelDifficulty="25"
+    commonness="100"
+    reward="0"
+    sideobjective="true"
+    MinDistFromSubs="1000"
+    SeparateSpawnPositionForEachMonster="false"
+    FailureCondition="OutpostDestroyed"
+    FailIfMonstersNotKilled="true"
+    ForceDestructibleOutposts="true"   
+    ForceAllowStealing="true" 
+    ForceRespawnInsideOutpost="true"
+    startdelay="60"
+    sonarlabel="missionsonarlabel.target"
+    maxsonarmarkerdistance="10000">
+    <MonsterWave>
+      <monster character="barracuda" amount="1"/>
+      <monster character="baranha" amount="3"/>
+    </MonsterWave>
+    <MonsterWave ForceSpawnAfter="120" DelayAfterPreviousWave="5">
+      <monster character="barracuda" amount="2"/>
+      <monster character="baranha" amount="6"/>
+    </MonsterWave>
+    <MonsterWave ForceSpawnAfter="180" DelayAfterPreviousWave="5">
+      <monster character="barracuda" amount="3"/>
+      <monster character="baranha" amount="8"/>
+    </MonsterWave>
+    <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
+    <message header="missionheader0.outpostdefensegeneric" text="missionsuccess.outpostdefensegeneric"/>
+    <ActionsOnSuccess CampaignOnly="true">
+      <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
+    </ActionsOnSuccess>
+    <ActionsOnFailure CampaignOnly="true">
+      <!-- lose 1 dweller if you don't complete the mission (e.g. leave without killing the monsters) -->
+      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
     <LocationType identifier="PlayerOutpost" />

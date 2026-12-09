@@ -676,4 +676,14 @@
   <entityname.alienpasskey>Alien Key</entityname.alienpasskey>
   <entitydescription.alienpasskey>An alien microchip of unknown purpose that self-destructs when touched.</entitydescription.alienpasskey>
 
+  <!-- generic text for outpost defense missions -->
+  <missionname.outpostdefensegeneric>Creature outpost attack</missionname.outpostdefensegeneric>
+  <missiondescription.outpostdefensegeneric>A swarm of creatures has ventured near [location1], and must've noticed there's something tasty inside the outpost. Take them down to save the outpost dwellers from becoming their meal!</missiondescription.outpostdefensegeneric>   
+  <missionsuccess.outpostdefensegeneric>The creatures have been killed, and [location1] is safe again.</missionsuccess.outpostdefensegeneric>
+  <missionfailure.outpostdefensegeneric>Fending off the creature swarm failed, costing a couple of lives.</missionfailure.outpostdefensegeneric>
+  <missionheader0.outpostdefensegeneric>Creatures terminated</missionheader0.outpostdefensegeneric>
+      
+     
+
+
 </infotext>
