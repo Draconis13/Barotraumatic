@@ -126,16 +126,16 @@
     sonarlabel="missionsonarlabel.target"
     maxsonarmarkerdistance="10000">
     <MonsterWave>
-      <monster character="barracuda" amount="1"/>
-      <monster character="baranha" amount="3"/>
+      <monster character="Barracuda" amount="1"/>
+      <monster character="Barahna" amount="3"/>
     </MonsterWave>
     <MonsterWave ForceSpawnAfter="120" DelayAfterPreviousWave="5">
-      <monster character="barracuda" amount="2"/>
-      <monster character="baranha" amount="6"/>
+      <monster character="Barracuda" amount="2"/>
+      <monster character="Barahna" amount="6"/>
     </MonsterWave>
     <MonsterWave ForceSpawnAfter="180" DelayAfterPreviousWave="5">
-      <monster character="barracuda" amount="3"/>
-      <monster character="baranha" amount="8"/>
+      <monster character="Barracuda" amount="3"/>
+      <monster character="Barahna" amount="8"/>
     </MonsterWave>
     <Icon texture="%ModDir:Home_and_Harbor%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.outpostdefensegeneric" text="missionsuccess.outpostdefensegeneric"/>
