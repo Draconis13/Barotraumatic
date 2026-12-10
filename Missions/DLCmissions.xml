@@ -40,7 +40,7 @@
     <MonsterWave ForceSpawnAfter="120" DelayAfterPreviousWave="5">
       <monster character="crawler" min="4" max="6"/>
     </MonsterWave>
-    <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
+    <Icon texture="%ModDir:Home_and_Harbor%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.outpostdefensegeneric" text="missionsuccess.outpostdefensegeneric"/>
     <ActionsOnSuccess CampaignOnly="true">
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
@@ -71,7 +71,7 @@
     commonness="30"
     reward="0"
     sideobjective="true"
-    MinDistFromSubs="1500"
+    MinDistFromSubs="1000"
     SeparateSpawnPositionForEachMonster="true"
     FailureCondition="OutpostDestroyed"
     FailIfMonstersNotKilled="true"
@@ -84,13 +84,13 @@
     <MonsterWave>
       <monster character="Leatherback" amount="1"/>
     </MonsterWave>
-    <MonsterWave ForceSpawnAfter="120" DelayAfterPreviousWave="10">
+    <MonsterWave ForceSpawnAfter="80" DelayAfterPreviousWave="5">
       <monster character="Leatherback" amount="1"/>
     </MonsterWave>
-    <MonsterWave ForceSpawnAfter="240" DelayAfterPreviousWave="10">
+    <MonsterWave ForceSpawnAfter="100" DelayAfterPreviousWave="5">
       <monster character="Leatherback_Porphyrios" min="1" max="1"/>
     </MonsterWave>
-    <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
+    <Icon texture="%ModDir:Home_and_Harbor%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.outpostdefensegeneric" text="missionsuccess.outpostdefensegeneric"/>
     <ActionsOnSuccess CampaignOnly="true">
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
@@ -126,18 +126,18 @@
     sonarlabel="missionsonarlabel.target"
     maxsonarmarkerdistance="10000">
     <MonsterWave>
-      <monster character="barracuda" amount="1"/>
-      <monster character="baranha" amount="3"/>
+      <monster character="Barracuda" amount="2"/>
+      <monster character="Barahna" amount="4"/>
     </MonsterWave>
-    <MonsterWave ForceSpawnAfter="120" DelayAfterPreviousWave="5">
-      <monster character="barracuda" amount="2"/>
-      <monster character="baranha" amount="6"/>
+    <MonsterWave ForceSpawnAfter="75" DelayAfterPreviousWave="3">
+      <monster character="Barracuda" amount="3"/>
+      <monster character="Barahna" amount="5"/>
     </MonsterWave>
-    <MonsterWave ForceSpawnAfter="180" DelayAfterPreviousWave="5">
-      <monster character="barracuda" amount="3"/>
-      <monster character="baranha" amount="8"/>
+    <MonsterWave ForceSpawnAfter="90" DelayAfterPreviousWave="3">
+      <monster character="Barracuda" amount="4"/>
+      <monster character="Barahna" amount="6"/>
     </MonsterWave>
-    <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
+    <Icon texture="%ModDir:Home_and_Harbor%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.outpostdefensegeneric" text="missionsuccess.outpostdefensegeneric"/>
     <ActionsOnSuccess CampaignOnly="true">
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
