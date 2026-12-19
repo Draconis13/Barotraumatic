@@ -417,7 +417,7 @@ MonsterEvent
   <!--                               Difficulty Set 1                            -->
   <!--                                ColdCaverns                                -->
   <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
-  <EventSet identifier="BTCColdCaverns1" biome="coldcaverns" minleveldifficulty="0" maxleveldifficulty="8" chooserandom="false" allowatstart="true" commonness="1000000" campaign="true">
+  <EventSet identifier="BTCColdCaverns1" biome="coldcaverns" minleveldifficulty="0" maxleveldifficulty="6" chooserandom="false" allowatstart="true" commonness="1000000" campaign="true">
     <Commonness commonness="1000000" />
 <!--   
   ____ _____ ___  __ ____   ______
@@ -1131,7 +1131,7 @@ _____ \_ |__ ___.__. ______ ______
   <!--                               Difficulty Set 2                          -->
   <!--                                ColdCaverns                              -->
   <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
-  <EventSet identifier="BTCColdCaverns2" biome="coldcaverns" minleveldifficulty="8" maxleveldifficulty="15" chooserandom="false" allowatstart="true" commonness="1000000" campaign="true">
+  <EventSet identifier="BTCColdCaverns2" biome="coldcaverns" minleveldifficulty="6" maxleveldifficulty="15" chooserandom="false" allowatstart="true" commonness="1000000" campaign="true">
     <Commonness commonness="1000000" />
 <!--   
   ____ _____ ___  __ ____   ______
@@ -5975,8 +5975,8 @@ _______ __ __|__| ____   ______
           </EventSet>
           <EventSet identifier="randomhusks" chooserandom="false" triggereventcooldown="false" allowatstart="true">
             <EventSet identifier="ruinhusks1" chooserandom="false" triggereventcooldown="false" allowatstart="true">
-              <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="2" spawntype="ruin" />
-              <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
+              <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="1" spawntype="ruin" />
+              <MonsterEvent characterfile="Husk_RandomHeavy" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
               <MonsterEvent characterfile="Husk_RandomTiny" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
             </EventSet>
             <EventSet identifier="ruinhusks2" chooserandom="false" triggereventcooldown="false" allowatstart="true">
@@ -8590,7 +8590,7 @@ _______ __ __|__| ____   ______
           <EventSet identifier="randomhusks" chooserandom="false" triggereventcooldown="false" allowatstart="true">
             <EventSet identifier="ruinhusks1" chooserandom="false" triggereventcooldown="false" allowatstart="true">
               <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="2" spawntype="ruin" />
-              <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
+              <MonsterEvent characterfile="Husk_RandomHeavy" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
               <MonsterEvent characterfile="Husk_RandomTiny" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
             </EventSet>
             <EventSet identifier="ruinhusks2" chooserandom="false" triggereventcooldown="false" allowatstart="true">
@@ -11241,7 +11241,7 @@ _______ __ __|__| ____   ______
           <EventSet identifier="randomhusks" chooserandom="false" triggereventcooldown="false" allowatstart="true">
             <EventSet identifier="ruinhusks1" chooserandom="false" triggereventcooldown="false" allowatstart="true">
               <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="2" spawntype="ruin" />
-              <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
+              <MonsterEvent characterfile="Husk_RandomHeavy" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
               <MonsterEvent characterfile="Husk_RandomTiny" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
             </EventSet>
             <EventSet identifier="ruinhusks2" chooserandom="false" triggereventcooldown="false" allowatstart="true">
@@ -14086,7 +14086,7 @@ _______ __ __|__| ____   ______
           <EventSet identifier="randomhusks" chooserandom="false" triggereventcooldown="false" allowatstart="true">
             <EventSet identifier="ruinhusks1" chooserandom="false" triggereventcooldown="false" allowatstart="true">
               <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="2" spawntype="ruin" />
-              <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
+              <MonsterEvent characterfile="Husk_RandomHeavy" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
               <MonsterEvent characterfile="Husk_RandomTiny" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
             </EventSet>
             <EventSet identifier="ruinhusks2" chooserandom="false" triggereventcooldown="false" allowatstart="true">
@@ -16949,7 +16949,7 @@ _______ __ __|__| ____   ______
               <MonsterEvent characterfile="Husk_RandomHeavy" minamount="1" maxamount="1" spawntype="ruin" probability="1" spawnpointtag="mazehusk" />
             </EventSet>
             <EventSet identifier="maze_husk_heavy2" chooserandom="false" triggereventcooldown="false" allowatstart="true">
-              <MonsterEvent characterfile="Husk_chimera_unarmoured" minamount="1" maxamount="1" spawntype="ruin" probability="1" spawnpointtag="mazehusk" />
+              <MonsterEvent characterfile="Husk_RandomHeavy" minamount="1" maxamount="1" spawntype="ruin" probability="1" spawnpointtag="mazehusk" />
             </EventSet>
             <EventSet identifier="ruinhusks1" chooserandom="false" triggereventcooldown="false" allowatstart="true">
               <MonsterEvent characterfile="FractalUndying" minamount="0" maxamount="1" spawntype="ruin" spawnpointtag="encounter_chambers1" />
@@ -19282,7 +19282,7 @@ _______ __ __|__| ____   ______
           <EventSet identifier="randomhusks" chooserandom="false" triggereventcooldown="false" allowatstart="true">
             <EventSet identifier="ruinhusks1" chooserandom="false" triggereventcooldown="false" allowatstart="true">
               <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="2" spawntype="ruin" />
-              <MonsterEvent characterfile="Husk_RandomLight" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
+              <MonsterEvent characterfile="Husk_RandomHeavy" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
               <MonsterEvent characterfile="Husk_RandomTiny" minamount="1" maxamount="1" spawntype="ruin" probability="0.5" />
             </EventSet>
             <EventSet identifier="ruinhusks2" chooserandom="false" triggereventcooldown="false" allowatstart="true">

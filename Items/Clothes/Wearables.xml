@@ -486,11 +486,12 @@
     </Holdable>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="tank">
       <Containable items="oxygensource" />
-      <StatusEffect type="OnWearing" target="Contained" playsoundonrequireditemfailure="true">
-        <RequiredItem items="oxygensource" type="Contained" matchonempty="true" />
-        <Conditional condition="lt 5.0" />
-        <Sound file="Content/Items/Weapons/honk.ogg" range="250" />
-      </StatusEffect>
+        <StatusEffect type="OnWearing" target="Contained" comparison="And" playsoundonrequireditemfailure="true" >
+          <Conditional condition="lt 5.0" />
+		  <Conditional IsPlayer="true"/>
+          <Conditional TargetGrandparent="true" IsDead="false" />
+          <Sound file="Content/Items/Weapons/honk.ogg" range="250" loop="true"/>
+        </StatusEffect>
     </ItemContainer>
     <aitarget maxsightrange="1500" />
   </Item>
@@ -607,11 +608,12 @@
           <Conditional NeedsAir="true" />
         </StatusEffect>
       </Containable>
-      <StatusEffect type="OnWearing" target="Contained" playsoundonrequireditemfailure="true">
-        <RequiredItem items="oxygensource" type="Contained" matchonempty="true" />
-        <Conditional condition="lte 0.0" />
-        <Sound file="Content/Items/Weapons/honk.ogg" range="250" loop="true"/>
-      </StatusEffect>
+        <StatusEffect type="OnWearing" target="Contained" comparison="And" playsoundonrequireditemfailure="true" >
+          <Conditional condition="lt 5.0" />
+		  <Conditional IsPlayer="true"/>
+          <Conditional TargetGrandparent="true" IsDead="false" />
+          <Sound file="Content/Items/Weapons/honk.ogg" range="250" loop="true"/>
+        </StatusEffect>
     </ItemContainer>
     <aitarget maxsightrange="1500" />
   </Item>

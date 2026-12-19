@@ -2394,7 +2394,7 @@ reward="1000"
   textidentifier=""
   name="The Resurrection"
   identifier="huntinggroundsnoreward11"
-  description="Research vessels have reported a large Fractal Destroyer has been brought back to life between [location1] and [location2]! Authorities are offering [reward] marks to whoever can eliminate the large mobile creature before it causes havoc on the nearby outposts." 
+  description="Research vessels have reported the wreck of an Abyssal sized Fractal Destroyer has been brought back to life between [location1] and [location2]! Authorities are offering [reward] marks to whoever can eliminate the large mobile creature before it causes havoc on the nearby outposts." 
   tags="huntinggroundsnoreward,huntinggrounds,killmonsterrare"
   type="Monster" sideobjective="true" 
   difficulty="4" 
@@ -2432,7 +2432,7 @@ reward="1000"
     <LocationType identifier="Abandoned" />
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
     <Characters>
-      <Character identifier="Husk_RandomLight" min="2" max="3" probability="0.1" />
+      <Character identifier="Husk_RandomLight" min="0" max="2" probability="0.1" />
       <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="crewmodule" />
       <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
       <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="engineeringmodule" />
@@ -2471,7 +2471,7 @@ reward="1000"
     <LocationType identifier="Abandoned" />
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
     <Characters>
-      <Character identifier="Husk_RandomTiny" min="2" max="3" probability="0.05" />
+      <Character identifier="Husk_RandomTiny" min="0" max="2" probability="0.05" />
       <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="crewmodule" />
       <Character identifier="bandit" from="abandonedoutpostnpcs" moduleflags="researchmodule" />
       <Character identifier="bandit_elite" from="abandonedoutpostnpcs" moduleflags="engineeringmodule" />
@@ -2510,7 +2510,7 @@ reward="1000"
       <Character identifier="mudraptor_unarmored" min="2" max="3" requirekill="true" />
       <Character identifier="mudraptor" min="6" max="8" requirekill="true" />
       <Character identifier="mudraptor_veteran" min="1" max="1" requirekill="true" multiplayeronly="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="securitymodule" probability="0.2" requirekill="false" />
+      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="securitymodule" min="0" max="1" probability="0.2" requirekill="false" />
     </Characters>
     <Items>
       <Item identifier="largemudraptoregg" spawnpointtags="nest">
@@ -2550,8 +2550,8 @@ reward="1000"
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
     <Characters>
       <Character identifier="Husk_RandomLight" min="0" max="2" />
-      <Character identifier="crawler" min="5" max="8" />
-      <Character identifier="Crawlersmart" min="1" max="3" />
+      <Character identifier="crawler" min="6" max="7" />
+      <Character identifier="Crawlersmart" min="2" max="3" />
       <Character identifier="Crawler_Abyss" asfaraspossible="true" min="1" max="2" />
       <Character identifier="Skrimsl" asfaraspossible="true" min="1" max="1" multiplayeronly="true" />
       <Character identifier="Crawlermetamorph" min="1" max="1" multiplayeronly="true" />
@@ -2695,7 +2695,7 @@ reward="1000"
   identifier="abandonedoutpostlatcher" textidentifier="abandonedoutpostmonsters" 
   tags="abandonedoutpost"
   type="AbandonedOutpost" 
-  reward="4100" 
+  reward="4800" 
   difficulty="4" 
   commonness="25"
   allowretry="true" 
@@ -2787,7 +2787,7 @@ reward="1000"
   type="OutpostDestroy" 
   reward="4100" 
   difficulty="4" 
-  commonness="30"
+  commonness="10"
   allowretry="true" 
   sonarlabel="target"
   targetitem="reactor"
@@ -2818,7 +2818,7 @@ reward="1000"
   type="OutpostDestroy" 
   reward="4100" 
   difficulty="4" 
-  commonness="30"
+  commonness="10"
   allowretry="true" 
   sonarlabel="target"
   unhideentitysubcategories="abandonedmonster"
@@ -2849,7 +2849,7 @@ reward="1000"
   type="OutpostDestroy" 
   reward="5000" 
   difficulty="4" 
-  commonness="30"
+  commonness="10"
   allowretry="true" 
   sonarlabel="target"
   unhideentitysubcategories="abandonedmonster"
@@ -2890,7 +2890,7 @@ reward="1000"
   type="AbandonedOutpost" 
   reward="4100" 
   difficulty="4" 
-  commonness="30"
+  commonness="10"
   allowretry="true" 
   sonarlabel="target"
   unhideentitysubcategories="abandonedmonster"
@@ -2949,13 +2949,13 @@ reward="1000"
     </Characters>
   </OutpostDestroyMission>
 
-  
+  <!-- Replace with Husk immortals -->
   <OutpostNestMission
   name="Cult Outpost Assassination"
   identifier="abandonedoutpostcultist" textidentifier="abandonedoutpostcultist" 
   tags="abandonedoutpost"
   type="OutpostDestroy" 
-  reward="4000" 
+  reward="5000" 
   difficulty="4" 
   commonness="20"
   allowretry="true" 
@@ -2977,12 +2977,12 @@ reward="1000"
       <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true"/>
       <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true"/>
       <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true"/>
-      <Character identifier="huskextremist" from="abandonedoutpostnpcs" moduleflags="crewmodule" requirekill="true" />
+      <Character identifier="HumanImmortalnovice" from="abandonedoutpostnpcs" moduleflags="crewmodule" requirekill="true" />
       <Character identifier="huskextremist" from="abandonedoutpostnpcs" moduleflags="researchmodule" requirekill="true" />
-      <Character identifier="huskextremist" from="abandonedoutpostnpcs" moduleflags="engineeringmodule" requirekill="true" />
+      <Character identifier="HumanImmortalnovice" moduleflags="engineeringmodule" requirekill="true" />
+      <Character identifier="HumanImmortalnovice" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
       <Character identifier="huskextremist" from="abandonedoutpostnpcs" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
-      <Character identifier="huskextremist" from="abandonedoutpostnpcs" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
-      <Character identifier="huskextremist_leader" from="abandonedoutpostnpcs" moduleflags="researchmodule" requirekill="true" />
+      <Character identifier="HumanImmortal" moduleflags="researchmodule" requirekill="true" />
 	  <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="securitymodule" probability="0.2" requirekill="false" />
     </Characters>
   </OutpostNestMission>
@@ -2992,7 +2992,7 @@ reward="1000"
   identifier="abandonedoutpostclown" textidentifier="abandonedoutpostclown" 
   tags="abandonedoutpost"
   type="OutpostDestroy" 
-  reward="3500" 
+  reward="5500" 
   difficulty="3" 
   commonness="20"
   allowretry="true" 
@@ -3005,25 +3005,19 @@ reward="1000"
     <LocationType identifier="Abandoned" />
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="15" />
     <Characters>
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="crewmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="researchmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="engineeringmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="securitymodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="seccrewmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="crewmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="researchmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="engineeringmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="securitymodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="seccrewmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="researchmodule" requirekill="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="crewmodule" requirekill="true" multiplayeronly="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="engineeringmodule" requirekill="true" multiplayeronly="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="securitymodule" requirekill="true" multiplayeronly="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="seccrewmodule" requirekill="true" multiplayeronly="true" />
-      <Character identifier="BTPsychoclown" from="BTPsychoclownstation" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
+      <Character identifier="Clowndeathmask" min="2" max="2" requirekill="true" />
+      <Character identifier="ClownWanderer" min="1" max="2" requirekill="true" />
+	  <Character identifier="ClownWandererElite" min="1" max="2" requirekill="true" />
+	  <Character identifier="Clownwrecker" min="2" max="3" requirekill="true" />
+      <Character identifier="ClownSawcrazy" min="1" max="1" requirekill="true" />
+	  <Character identifier="Husk_RandomTiny" min="0" max="1" requirekill="true" />
+	  <Character identifier="ClownBomber" min="0" max="1" requirekill="true" />
+	  <Character identifier="Clownhomie" min="0" max="1" requirekill="false" />
+      <Character identifier="Clownbox" min="0" max="1" requirekill="false" asfaraspossible="true" />
+	  <Character identifier="ClownWanderer" min="1" max="2" requirekill="true" multiplayeronly="true" asfaraspossible="true" />
+      <Character identifier="ClownWandererElite" min="1" max="1" requirekill="true" multiplayeronly="true" asfaraspossible="true" />
+	  <Character identifier="ClownSawcrazy" min="1" max="1" requirekill="true"  multiplayeronly="true" />
     </Characters>
-    <TriggerEvent state="0" delay="5" eventidentifier="assassinationofjacovsubra1" campaignonly="true" />
   </OutpostNestMission>
 
   <OutpostNestMission
@@ -3031,7 +3025,7 @@ reward="1000"
   identifier="abandonedoutpostclownbandit" textidentifier="abandonedoutpostclown" 
   tags="abandonedoutpost"
   type="OutpostDestroy" 
-  reward="3500" 
+  reward="4500" 
   difficulty="3" 
   commonness="20" 
   allowretry="true" 
@@ -3072,7 +3066,7 @@ reward="1000"
   identifier="abandonedoutpostfroggetaboutit" textidentifier="abandonedoutpostmonsters" 
   tags="abandonedoutpost"
   type="AbandonedOutpost" 
-  reward="3500" 
+  reward="4500" 
   difficulty="4" 
   commonness="15" allowretry="true" 
   sonarlabel="target" unhideentitysubcategories="abandonedmonster"
