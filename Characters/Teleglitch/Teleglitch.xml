@@ -1,7 +1,7 @@
 ﻿<Character HasCharacterInfo="False" SpeciesName="Teleglitch" Tags="" SpeciesTranslationOverride="" DisplayName="" Group="anomaly" Humanoid="False" HasInfo="False" CanInteract="True" CanClimb="True" ForceSlowClimbing="False" Husk="False" HuskedSpecies="" NonHuskedSpecies="" UseHuskAppendage="False" NeedsAir="False" NeedsWater="False" UseHumanAI="False" IsMachine="False" CanSpeak="True" ShowHealthBar="True" UseBossHealthBar="False" Noise="750" Visibility="1" BloodDecal="blood" BleedParticleAir="blooddrop" BleedParticleWater="waterblood" BleedParticleMultiplier="1" CanEat="False" EatingSpeed="0.1" UsePathFinding="True" PathFinderPriority="0.6999999" HideInSonar="True" HideInThermalGoggles="True" SonarDisruption="1" DistantSonarRange="0" DisableDistance="10000" SoundInterval="10" DrawLast="False" AITurretPriority="1" AISlowTurretPriority="1" DespawnContainer="" MusicType="monster" MusicCommonness="1" MusicRangeMultiplier="1" UnlockKillAchievementForWholeCrew="False">
   <ragdolls folder="default" />
   <animations folder="default" />
-  <health Vitality="15" DoesBleed="False" CrushDepth="Infinity" UseHealthWindow="False" BleedingReduction="10" BurnReduction="0" ConstantHealthRegeneration="0.1" HealthRegenerationWhenEating="100" StunImmunity="True" PoisonImmunity="True" PoisonVulnerability="1" EmpVulnerability="0" ApplyMovementPenalties="True" DieFromBeheading="True" AllowSeveringLegs="False" ApplyAfflictionColors="False" Immunities="">
+  <health Vitality="15" DoesBleed="False" CrushDepth="Infinity" UseHealthWindow="False" BleedingReduction="10" BurnReduction="0" ConstantHealthRegeneration="0.1" HealthRegenerationWhenEating="100" StunImmunity="false" PoisonImmunity="True" PoisonVulnerability="1" EmpVulnerability="0" ApplyMovementPenalties="True" DieFromBeheading="True" AllowSeveringLegs="False" ApplyAfflictionColors="False" Immunities="stun,paralysis,nausea,psychosis">
     <MedUISilhouette texture="Content/UI/Health/MedUI_Silhouette.png" columns="8" rows="2" sourcerect="0,0,1008,748" />
     <MedUIExtra texture="Content/UI/Health/MedUIExtra.png" columns="4" rows="4" sourcerect="0,0,1024,1024" />
     <Limb>
@@ -49,6 +49,14 @@
     <sound file="Content/Items/Alien/AlienCoil1.ogg" range="1000" selectionmode="random" />
     <sound file="Content/Items/Alien/AlienCoil2.ogg" range="1000" selectionmode="random" />
     <sound file="Content/Items/Alien/AlienCoil3.ogg" range="1000" selectionmode="random" />
+  </StatusEffect>
+  <!-- electricshock can damage the teleglitch -->
+  <StatusEffect type="OnActive" target="This" disabledeltatime="true" interval="2">
+    <Conditional electricshock="gt 0" />
+    <ReduceAffliction Identifier="electricshock" amount="999" />
+    <Affliction identifier="internaldamage" amount="2" />    
+    <ParticleEmitter particle="ElectricShock" anglemin="0" anglemax="360" scalemin="0.35" scalemax="0.5" particleamount="1" velocitymin="0" velocitymax="0" distancemin="0" distancemax="0" colormultiplier="100,255,220,200" />
+    <ParticleEmitter particle="shockwave" anglemin="0" anglemax="360" scalemin="0.5" scalemax="0.75" particleamount="5" colormultiplier="0,150,200,255" />
   </StatusEffect>
   <StatusEffect type="OnDeath" target="This">
     <sound File="%ModDir:2518816103%/Characters/Teleglitch/TeleglitchDie.ogg" Range="2000" Volume="1.5" />

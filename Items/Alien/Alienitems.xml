@@ -74,7 +74,7 @@
         <Affliction identifier="stun" strength="1.5" probability="0.25"/>
       </Attack>
       <StatusEffect type="OnUse" target="This">
-        <Explosion range="200" empstrength="0" force="15" shockwave="false" flames="false" smoke="true" sparks="true" underwaterbubble="true" camerashake="6">
+        <Explosion range="200" empstrength="0" force="15" shockwave="false" flames="false" smoke="true" sparks="true" underwaterbubble="false" camerashake="6">
         </Explosion>
         <Explosion range="1500.0" camerashake="3" force="0.0" showeffects="false" />
         <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge1.ogg" range="3000" frequencymultiplier="1.5" selectionmode="random" />
