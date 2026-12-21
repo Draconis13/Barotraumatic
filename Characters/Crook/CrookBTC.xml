@@ -121,7 +121,7 @@
     <Conditional speciesname="neq crookBTCaggressive" />
     <SpawnCharacter speciesname="crookBTCaggressive" count="1" transfercontrol="true" removepreviouscharacter="true" transferafflictions="true" transferbuffs="true" />
   </StatusEffect>
-  <StatusEffect type="OnActive" target="This" stackable="false" delay="1" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
+  <StatusEffect type="OnActive" target="This" stackable="false" delay="2" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
   	<RemoveCharacter />
     <Conditional isdead="false" />
     <Conditional crooksatisfactionBTC="gt 90" />
