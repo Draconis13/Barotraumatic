@@ -6430,20 +6430,18 @@ _____ \_ |__ ___.__. ______ ______
       <!-- populate the abyssal void -->
       <EventSet identifier="abyssal_void" chooserandom="true" allowatstart="true" triggereventcooldown="false" ignorecooldown="false" disableinhuntinggrounds="true" resettime="600">
         <EventSet identifier="boss" chooserandom="true" eventcount="1" commonness="70">
-          <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="1" maxamountperlevel="5" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Latcher_Cyclops" minamount="1" maxamount="1" maxamountperlevel="5" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Charybdis" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Endworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Polychaetes" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Latcher_Trapper" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="FractalPylon" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Chelicerate" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Voidleviathan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Harpoonwhale" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" maxamountperlevel="20" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Charybdis" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Endworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Polychaetes" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Latcher_Trapper" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="3" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="FractalPylon" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Voidleviathan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Harpoonwhale" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" maxamountperlevel="3" spawntype="abyss" musictype="deep" />
         </EventSet>
         <EventSet identifier="swarm" chooserandom="true" commonness="20">
           <EventSet chooserandom="false">
@@ -9080,20 +9078,18 @@ _____ \_ |__ ___.__. ______ ______
       <!-- populate the abyssal void -->
       <EventSet identifier="abyssal_void" chooserandom="true" allowatstart="true" triggereventcooldown="false" ignorecooldown="false" disableinhuntinggrounds="true" resettime="600">
         <EventSet identifier="boss" chooserandom="true" eventcount="1" commonness="70">
-          <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="1" maxamountperlevel="5" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Latcher_Cyclops" minamount="1" maxamount="1" maxamountperlevel="5" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Charybdis" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Endworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Polychaetes" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Latcher_Trapper" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="FractalPylon" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Chelicerate" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Voidleviathan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="5" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Harpoonwhale" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" maxamountperlevel="20" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Charybdis" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Endworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Polychaetes" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Latcher_Trapper" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="3" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="FractalPylon" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Voidleviathan" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Harpoonwhale" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
         </EventSet>
         <EventSet identifier="swarm" chooserandom="true" commonness="20">
           <EventSet chooserandom="false">
@@ -11772,26 +11768,24 @@ _____ \_ |__ ___.__. ______ ______
       <EventSet identifier="abyssal_void" chooserandom="true" allowatstart="true" triggereventcooldown="false" ignorecooldown="false" disableinhuntinggrounds="true" resettime="600">
         <EventSet identifier="common" chooserandom="true" eventcount="1" commonness="70">
           <MonsterEvent characterfile="Watcherelite" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="3" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Harpoonwhale" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Latcher" minamount="1" maxamount="1" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="FractalPylon" minamount="1" maxamount="1" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Latcher_Trapper" minamount="1" maxamount="1" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Praywhalemineral" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Fault" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Hammerhead_Abyss" minamount="4" maxamount="5" scatter="3000" delaybetweenspawns="5" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Hermitdugong" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Shadowwhale" minamount="2" maxamount="3" scatter="2000" delaybetweenspawns="5" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Endworm" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="2" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Praywhalemineral" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Fault" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Hammerhead_Abyss" minamount="4" maxamount="5" scatter="3000" delaybetweenspawns="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Hermitdugong" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Shadowwhale" minamount="2" maxamount="3" scatter="2000" delaybetweenspawns="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Endworm" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
+          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="2" scatter="3000" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="FractalSentry" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Voidleviathan" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Cthulhu" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Watcher_Cephalopod2" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="4" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Watcher_Cephalopod2" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="2" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
         </EventSet>
         <EventSet identifier="swarm" chooserandom="true" commonness="20">
           <EventSet chooserandom="false">
@@ -11940,6 +11934,9 @@ _____ \_ |__ ___.__. ______ ______
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Praywhalemineral" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           </EventSet>
+		  <EventSet chooserandom="false">
+            <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
+          </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Thalatocyte" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
             <MonsterEvent characterfile="Brainmoss1" minamount="1" maxamount="2" scatter="5000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -12041,6 +12038,9 @@ _____ \_ |__ ___.__. ______ ______
           </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+          </EventSet>
+		   <EventSet chooserandom="false">
+            <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
         </EventSet>
       </EventSet>
@@ -12152,6 +12152,9 @@ _____ \_ |__ ___.__. ______ ______
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
+		  <EventSet chooserandom="false">
+            <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+          </EventSet>
         </EventSet>
       </EventSet>
       <EventSet identifier="GreatSeaAbyssFish3" chooserandom="true" mindistancetraveled="0.75" minmissiontime="2500" allowatstart="false" triggereventcooldown="true" ignorecooldown="false" delaywhencrewaway="false">
@@ -12248,6 +12251,9 @@ _____ \_ |__ ___.__. ______ ______
           </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Clownhead" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+          </EventSet>
+		  <EventSet chooserandom="false">
+            <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
         </EventSet>
       </EventSet>
@@ -14635,27 +14641,26 @@ _____ \_ |__ ___.__. ______ ______
       <EventSet identifier="abyssal_void" chooserandom="true" allowatstart="true" triggereventcooldown="false" ignorecooldown="false" disableinhuntinggrounds="true" resettime="600">
         <EventSet identifier="common" chooserandom="true" eventcount="1" commonness="70">
           <MonsterEvent characterfile="Watcherelite" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Harpoonwhale" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="4" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Harpoonwhale" minamount="2" maxamount="3" scatter="3000" delaybetweenspawns="4" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Latcher" minamount="1" maxamount="1" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="FractalPylon" minamount="1" maxamount="1" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Latcher_Trapper" minamount="1" maxamount="1" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Praywhalemineral" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Fault" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Fault_Large" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" delaybetweenspawns="5" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Hermitdugong" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Shadowwhale" minamount="2" maxamount="3" scatter="2000" delaybetweenspawns="5" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Praywhalemineral" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Fault" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Fault_Large" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" delaybetweenspawns="1" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Hermitdugong" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Shadowwhale" minamount="2" maxamount="3" scatter="2000" delaybetweenspawns="4" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Endworm" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="2" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="2" scatter="3000" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="FractalSentry" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Voidleviathan" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Cthulhu" minamount="1" maxamount="1" scatter="3000" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Watcher_Cephalopod2" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
-          <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" spawntype="abyss" delaybetweenspawns="5" />
+          <MonsterEvent characterfile="Watcher_Cephalopod" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="3" maxamountperlevel="4" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Watcher_Cephalopod2" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="2" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
+          <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="2" maxamountperlevel="2" spawntype="abyss" musictype="deep" />
         </EventSet>
         <EventSet identifier="swarm" chooserandom="true" commonness="20">
           <EventSet chooserandom="false">
@@ -14802,6 +14807,9 @@ _____ \_ |__ ___.__. ______ ______
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Praywhalemineral" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
           </EventSet>
+		  <EventSet chooserandom="false">
+            <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
+          </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Thalatocyte" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
             <MonsterEvent characterfile="Brainmoss1" minamount="1" maxamount="2" scatter="5000" delaybetweenspawns="1" spawntype="mainpath,sidepath" />
@@ -14902,13 +14910,16 @@ _____ \_ |__ ___.__. ______ ______
             <MonsterEvent characterfile="Prawn_Razor" minamount="0" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
-            <MonsterEvent characterfile="Huskchimerabroodmother" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Crawlerhusk" minamount="3" maxamount="4" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Husk_chimera_unarmoured" minamount="1" maxamount="2" probability="0.5" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Husk_prowler" minamount="0" maxamount="2" probability="0.3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
+            <MonsterEvent characterfile="Huskchimerabroodmother" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Crawlerhusk" minamount="3" maxamount="4" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Husk_chimera_unarmoured" minamount="1" maxamount="2" probability="0.5" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Husk_prowler" minamount="0" maxamount="2" probability="0.3" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
-            <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
+            <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+          </EventSet>
+		  <EventSet chooserandom="false">
+            <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
         </EventSet>
       </EventSet>
@@ -14980,10 +14991,10 @@ _____ \_ |__ ___.__. ______ ______
             <MonsterEvent characterfile="Skrimsl" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
-            <MonsterEvent characterfile="Hammerhead_DigermNamed" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Hammerhead_Abyss" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Hammerhead_hard" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Hammerhead_young" minamount="0" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
+            <MonsterEvent characterfile="Hammerhead_DigermNamed" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Hammerhead_Abyss" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Hammerhead_hard" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Hammerhead_young" minamount="0" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Thresherking" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
@@ -15002,10 +15013,10 @@ _____ \_ |__ ___.__. ______ ______
             <MonsterEvent characterfile="Prawn_Razor" minamount="0" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
-            <MonsterEvent characterfile="Huskchimerabroodmother" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Crawlerhusk" minamount="3" maxamount="4" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Husk_chimera_unarmoured" minamount="1" maxamount="2" probability="0.5" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Husk_prowler" minamount="0" maxamount="2" probability="0.3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
+            <MonsterEvent characterfile="Huskchimerabroodmother" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Crawlerhusk" minamount="3" maxamount="4" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Husk_chimera_unarmoured" minamount="1" maxamount="2" probability="0.5" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Husk_prowler" minamount="0" maxamount="2" probability="0.3" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Mine" minamount="5" maxamount="7" scatter="5000" spawntype="abyss" delaybetweenspawns="5" />
@@ -15025,6 +15036,9 @@ _____ \_ |__ ___.__. ______ ______
           </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Cthulhuadolescent" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+          </EventSet>
+		  		  <EventSet chooserandom="false">
+         <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
         </EventSet>
       </EventSet>
@@ -15096,10 +15110,10 @@ _____ \_ |__ ___.__. ______ ______
             <MonsterEvent characterfile="Skrimsl" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
-            <MonsterEvent characterfile="Hammerhead_DigermNamed" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Hammerhead_Abyss" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Hammerhead_hard" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
-            <MonsterEvent characterfile="Hammerhead_young" minamount="0" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="mainpath,sidepath" />
+            <MonsterEvent characterfile="Hammerhead_DigermNamed" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Hammerhead_Abyss" minamount="2" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Hammerhead_hard" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+            <MonsterEvent characterfile="Hammerhead_young" minamount="0" maxamount="3" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Thresherking" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
@@ -15128,6 +15142,9 @@ _____ \_ |__ ___.__. ______ ______
           </EventSet>
           <EventSet chooserandom="false">
             <MonsterEvent characterfile="Clownhead" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
+          </EventSet>
+		  <EventSet chooserandom="false">
+            <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" spawntype="abyss" />
           </EventSet>
         </EventSet>
       </EventSet>
@@ -17625,7 +17642,6 @@ _____ \_ |__ ___.__. ______ ______
           <MonsterEvent characterfile="FractalSentry" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1200" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="2" scatter="2000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Charybdis_Alpha" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
@@ -19880,7 +19896,6 @@ _____ \_ |__ ___.__. ______ ______
           <MonsterEvent characterfile="FractalSentry" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Riftworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="1200" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Molochgreen" minamount="1" maxamount="2" scatter="2000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
-          <MonsterEvent characterfile="Moloch_Boss" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="2" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Charybdis_Alpha" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="flooded" />
           <MonsterEvent characterfile="Rockworm" minamount="1" maxamount="2" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="deep" />
           <MonsterEvent characterfile="Voidstalker" minamount="1" maxamount="1" scatter="3000" delaybetweenspawns="5" maxamountperlevel="1" spawntype="abyss" musictype="deep" />

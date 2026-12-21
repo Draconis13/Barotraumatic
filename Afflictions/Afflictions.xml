@@ -1821,7 +1821,7 @@
     <Effect minstrength="0" maxstrength="100" strengthchange="0.2" />
   </Affliction>
 
-  <Affliction name="crooksatisfaction" identifier="crooksatisfactionBTC" type="crooksatisfaction" showiconthreshold="1000" ShowIconToOthersThreshold="1000" showinhealthscannerthreshold="1000" maxstrength="100">
+  <Affliction name="crooksatisfactionBTC" identifier="crooksatisfactionBTC" type="crooksatisfactionBTC" showiconthreshold="1000" ShowIconToOthersThreshold="1000" showinhealthscannerthreshold="1000" maxstrength="100">
     <Effect minstrength="0" maxstrength="100" strengthchange="-0.05" />
   </Affliction>
 

@@ -165,7 +165,6 @@
     <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="235,156,67,82" origin="0.5,0.5" />
     <Deconstruct time="10">
       <Item identifier="alienblood" />
-      <Item identifier="adrenalinegland" />
     </Deconstruct>
     <Body width="110" height="120" friction="1.0" restitution="0.01" angulardamping="1.0" />
     <Holdable slots="RightHand,LeftHand,Any" holdpos="0,-70" handle1="0,10" handle2="0,-10">
@@ -196,7 +195,6 @@
     <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="80,105,124,147" origin="0.5,0.5" />
     <Deconstruct time="10">
       <Item identifier="alienblood" />
-      <Item identifier="adrenalinegland" />
     </Deconstruct>
     <!-- rectangular body to prevent the egg from rolling -->
     <Body width="110" height="120" friction="1.0" restitution="0.01" angulardamping="1.0" />
