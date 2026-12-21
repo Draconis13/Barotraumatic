@@ -2390,6 +2390,29 @@ reward="1000"
     <Icon texture="Content/UI/MissionIcons2.png" sourcerect="256,768,256,256" color="214,50,48" />
     <message header="Target terminated" text="The monster is dead. Navigate the submarine out of the cavern to claim the reward." />
   </MonsterMission>
+  
+    <MonsterMission
+  textidentifier=""
+  name="Hunting grounds"
+  identifier="huntinggroundsnoreward17"
+  description="Seismic readings in the area indicate an Leviathan size creature is within the area. All routes to [location1] and [location2] are closed off until the creature is eliminated. Administrators are rewarding a hefty [reward] marks to anyone who can kill the creature." 
+  tags="huntinggroundsnoreward,huntinggrounds,killmonsterrare"
+  type="Monster" sideobjective="true" 
+  difficulty="4" 
+  commonness="0" 
+  reward="8500" 
+  spawntype="Abyss" 
+  sonarlabel="target"
+  maxsonarmarkerdistance="20000"
+  successmessage="">
+      <monster character="Husk_scylla" min="1" max="1" /> 
+      <monster character="Husk_RandomLight" min="2" max="3" />
+      <monster character="Husk_RandomTiny" min="1" max="2" />
+    <Reputation identifier="separatists" amount="3" />
+    <Reputation identifier="coalition" amount="3" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="256,768,256,256" color="214,50,48" />
+    <message header="Target terminated" text="The monster is dead. Navigate the submarine out of the cavern to claim the reward." />
+  </MonsterMission>
 
   <MonsterMission
   textidentifier=""
