@@ -46,6 +46,7 @@
      <Item identifier="alienblood" amount="2" />
     <Item Identifier="swimbladder" />
 	<Item identifier="scrap" amount="1" />
+	<Item identifier="endwormparasites" />
   </Inventory>
   <StatusEffect type="OnActive" target="this">
     <Sound file="Content/Sounds/MONSTER_farLayer.ogg" loop="true" range="2500" dontmuffle="true" volume="0.5" />

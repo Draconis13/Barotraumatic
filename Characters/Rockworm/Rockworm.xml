@@ -17,7 +17,7 @@
   <inventory accessiblebyowner="False" Slots="Any, Any, Any, Any, Any" AccessibleWhenAlive="False" Commonness="3">
     <Item amount="4" Identifier="galena" />
     <Item amount="2" Identifier="fishoil" />
-    <Item amount="2" Identifier="hydroxyapatite" />
+    <Item amount="4" Identifier="hydroxyapatite" />
   </inventory>
   <inventory accessiblebyowner="False" Slots="Any, Any, Any, Any, Any" AccessibleWhenAlive="False" Commonness="3">
     <Item amount="6" Identifier="galena" />

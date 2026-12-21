@@ -1817,7 +1817,7 @@
     <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="128,768,128,128" color="195,136,60,255" origin="0,0" />
   </Affliction>
 
-  <Affliction name="crookanger" identifier="crookangerBTC" type="crookanger" showiconthreshold="1000" ShowIconToOthersThreshold="1000" showinhealthscannerthreshold="1000" maxstrength="100">
+  <Affliction name="crookangerBTC" identifier="crookangerBTC" type="crookangerBTC" showiconthreshold="1000" ShowIconToOthersThreshold="1000" showinhealthscannerthreshold="1000" maxstrength="100">
     <Effect minstrength="0" maxstrength="100" strengthchange="0.2" />
   </Affliction>
 
@@ -1825,7 +1825,7 @@
     <Effect minstrength="0" maxstrength="100" strengthchange="-0.05" />
   </Affliction>
 
-  <Affliction name="crookopenmouth" identifier="crookopenmouthBTC" type="crookopenmouth" showiconthreshold="1000" ShowIconToOthersThreshold="1000" showinhealthscannerthreshold="1000" maxstrength="100">
+  <Affliction name="crookopenmouthBTC" identifier="crookopenmouthBTC" type="crookopenmouthBTC" showiconthreshold="1000" ShowIconToOthersThreshold="1000" showinhealthscannerthreshold="1000" maxstrength="100">
     <Effect minstrength="0" maxstrength="100" strengthchange="-5" />
   </Affliction>
 

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Character speciesname="CrookBTC" humanoid="False" blooddecal="blackblood" caninteract="True" canclimb="true" ForceSlowClimbing="true" bleedparticleair="blackblooddrop" bleedparticlewater="blackwaterblood" group="human" husk="False" needsair="False" canspeak="False" noise="100" eatingspeed="7" displayname="" visibility="100" SoundInterval="25" pathfinderpriority="15" hasinfo="False" usehuskappendage="False" AISlowTurretPriority="0.5" HideInSonar="true" HideInThermalGoggles="true">
+<Character speciesname="CrookBTC" humanoid="False" blooddecal="blackblood" caninteract="True" canclimb="true" ForceSlowClimbing="false" bleedparticleair="blackblooddrop" bleedparticlewater="blackwaterblood" group="human" husk="False" needsair="False" canspeak="False" noise="100" eatingspeed="7" displayname="" visibility="100" SoundInterval="25" pathfinderpriority="15" hasinfo="False" usehuskappendage="False" AISlowTurretPriority="0.5" HideInSonar="true" HideInThermalGoggles="true">
   <ragdolls folder="default" />
   <animations folder="default" />
   <damageemitter particle="blackblood" particleamount="15" anglemin="0" anglemax="0" scalemin="0.7" scalemax="1" velocitymin="0" velocitymax="0" emitinterval="0" particlespersecond="0" highqualitycollisiondetection="False" copyentityangle="False" />
@@ -42,6 +42,7 @@
     <Affliction identifier="crookangerBTC" strength="1" probability="1" />
   </StatusEffect>
   <StatusEffect type="OnActive" target="This" stackable="false" delay="1" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
+  	<RemoveCharacter />
     <Conditional AIState="Hiding" />
     <Conditional speciesname="crookBTCoutside" />
     <Conditional isdead="false" />
@@ -54,7 +55,7 @@
     <sound file="%ModDir%/Characters/Crook/eat1.ogg" range="5000.0" volume="1" frequencymultiplier="0.9,1.1" selectionmode="Random" />
     <sound file="%ModDir%/Characters/Crook/eat2.ogg" range="5000.0" volume="1" frequencymultiplier="0.9,1.1" selectionmode="Random" />
     <Affliction identifier="crookopenmouthBTC" strength="11" probability="1" />
-    <Affliction identifier="crooksatisfactionBTC" strength="3" probability="1" />
+    <Affliction identifier="crooksatisfactionBTC" strength="4.5" probability="1" />
     <ReduceAffliction identifier="crookangerBTC" strength="3" probability="1" />
     <ParticleEmitter particle="blackgib" particleamount="37" velocitymin="80" velocitymax="150" anglemin="90" anglemax="180" scalemin="0.4" scalemax="1" emitinterval="0" particlespersecond="0" highqualitycollisiondetection="False" copyentityangle="False" />
   </StatusEffect>
@@ -114,30 +115,35 @@
     <Affliction identifier="crookangerBTC" strength="20" probability="1" />
   </StatusEffect>
   <StatusEffect type="OnActive" target="This" oneshot="true" stackable="false" delay="0.5" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
+  	<RemoveCharacter />
     <Conditional isdead="false" />
     <Conditional crookangerBTC="gt 90" />
     <Conditional speciesname="neq crookBTCaggressive" />
     <SpawnCharacter speciesname="crookBTCaggressive" count="1" transfercontrol="true" removepreviouscharacter="true" transferafflictions="true" transferbuffs="true" />
   </StatusEffect>
-  <StatusEffect type="OnActive" target="This" oneshot="true" stackable="false" delay="1" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
+  <StatusEffect type="OnActive" target="This" stackable="false" delay="1" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
+  	<RemoveCharacter />
     <Conditional isdead="false" />
     <Conditional crooksatisfactionBTC="gt 90" />
     <Conditional speciesname="neq crookBTCaggressive" />
     <Conditional speciesname="neq crookBTCsatisfied" />
+	<Affliction identifier="haste" amount="40" MultiplyByMaxVitality="true" />
     <SpawnItem identifier="crookfurBTC" spawnposition="This" count="2" spread="1" SpawnRotationType="None" Rotation="90" aimspread="30" Impulse="3" />
     <SpawnCharacter speciesname="crookBTCsatisfied" count="1" transfercontrol="true" removepreviouscharacter="true" transferafflictions="true" transferbuffs="true" />
   </StatusEffect>
   <StatusEffect type="OnActive" target="This" oneshot="true" stackable="false" delay="10" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND" onlyoutside="true">
+  	<RemoveCharacter />
     <Conditional isdead="false" />
     <Conditional speciesname="eq crookBTCinside" />
     <SpawnCharacter speciesname="crookBTCoutside" count="1" transfercontrol="true" removepreviouscharacter="true" transferafflictions="true" transferbuffs="true" />
   </StatusEffect>
   <StatusEffect type="OnActive" target="This" stackable="false" delay="60" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND" onlyoutside="true">
+  	<RemoveCharacter />
     <Conditional isdead="false" />
     <Conditional speciesname="eq crookBTCsatisfied" />
-    <RemoveCharacter />
   </StatusEffect>
   <StatusEffect type="OnActive" target="This" oneshot="true" stackable="false" delay="180" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
+  	<RemoveCharacter />
     <Conditional isdead="false" />
     <Conditional speciesname="eq crookBTCoutside" />
     <SpawnCharacter speciesname="crookBTCsatisfied" count="1" transfercontrol="true" removepreviouscharacter="true" transferafflictions="true" transferbuffs="true" />
@@ -149,11 +155,12 @@
     <Affliction identifier="stun" strength="0.5" probability="1" />
   </StatusEffect>
   <StatusEffect type="OnActive" target="This" oneshot="true" stackable="false" delay="0.2" checkconditionalalways="true" disabledeltatime="true" ConditionalComparison="AND">
+  	<RemoveCharacter />
     <Conditional isdead="false" />
     <Conditional speciesname="eq crookbtc" />
     <SpawnCharacter speciesname="crookBTCoutside" count="1" transfercontrol="true" removepreviouscharacter="true" transferafflictions="true" transferbuffs="true" />
   </StatusEffect>
   	<StatusEffect type="OnDeconstructed" target="Character">
-    <SpawnItem identifiers="alienblood" spawnposition="ThisInventory" count="1" probability="1" />
+    <SpawnItem identifiers="monstermeat" spawnposition="ThisInventory" count="2" probability="1" />
   </StatusEffect>
 </Character>

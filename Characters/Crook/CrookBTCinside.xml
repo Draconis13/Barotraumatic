@@ -4,9 +4,9 @@
     <target tag="human" state="Observe" priority="20" attackdistance="1000" timer="7" reactdistance="0">
       <Conditional TargetSelf="True" aistate="neq Eat" />
     </target>
-    <target tag="monsterfood" state="Eat" priority="5" PerceptionDistanceMultiplier="0.028" />
-	<target tag="basicfooditem" state="Eat" priority="5" PerceptionDistanceMultiplier="0.028" />
-	<target tag="rawfishitem" state="Eat" priority="5" PerceptionDistanceMultiplier="0.028" />
-    <target tag="dead" state="Eat" priority="5" PerceptionDistanceMultiplier="0.1" />
+    <target tag="monsterfood" state="Eat" priority="5" PerceptionDistanceMultiplier="0.07" />
+	<target tag="basicfooditem" state="Eat" priority="5" PerceptionDistanceMultiplier="0.07" />
+	<target tag="rawfishitem" state="Eat" priority="5" PerceptionDistanceMultiplier="0.07" />
+    <target tag="dead" state="Eat" priority="5" PerceptionDistanceMultiplier="0.12" />
   </ai>
 </Charactervariant>

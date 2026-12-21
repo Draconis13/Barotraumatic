@@ -45,6 +45,21 @@
       <Item identifier="endwormtooth" />
       <Item identifier="bigpileofshit" />
       <Item identifier="scrap" amount="2" />
+	  <Item identifier="endwormparasites" />
+    </Inventory>
+	    <Inventory slots="Any, Any, Any, Any, Any, Any, Any, Any" accessiblewhenalive="False" commonness="10">
+      <Item identifier="alienblood" amount="6" />
+      <Item identifier="endwormshell" amount="2" />
+      <Item identifier="endwormtooth" />
+      <Item identifier="bigpileofshit" />
+	  <Item identifier="endwormparasites" />
+    </Inventory>
+	    <Inventory slots="Any, Any, Any, Any, Any, Any, Any, Any" accessiblewhenalive="False" commonness="10">
+      <Item identifier="alienblood" amount="6" />
+      <Item identifier="endwormshell" />
+      <Item identifier="endwormtooth" />
+      <Item identifier="bigpileofshit" />
+      <Item identifier="scrap" amount="2" />
     </Inventory>
 	    <Inventory slots="Any, Any, Any, Any, Any, Any, Any, Any" accessiblewhenalive="False" commonness="10">
       <Item identifier="alienblood" amount="6" />
